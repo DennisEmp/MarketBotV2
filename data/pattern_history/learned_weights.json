@@ -1,0 +1,414 @@
+{
+  "updated_at": "2026-03-25T17:08:19.326987",
+  "n_files": 3,
+  "n_records": 152,
+  "min_samples": 10,
+  "pattern_weights": {
+    "High ieri|generale": {
+      "pattern_name": "High ieri",
+      "agent": "generale",
+      "total": 26,
+      "win": 11,
+      "loss": 15,
+      "win_rate": 0.423,
+      "boost": 0.892,
+      "by_day": {
+        "1": {
+          "win": 11,
+          "loss": 15,
+          "win_rate": 0.423
+        }
+      }
+    },
+    "Resistenza|generale": {
+      "pattern_name": "Resistenza",
+      "agent": "generale",
+      "total": 17,
+      "win": 7,
+      "loss": 10,
+      "win_rate": 0.412,
+      "boost": 0.876,
+      "by_day": {
+        "1": {
+          "win": 7,
+          "loss": 10,
+          "win_rate": 0.412
+        }
+      }
+    },
+    "Resistenza|elite": {
+      "pattern_name": "Resistenza",
+      "agent": "elite",
+      "total": 42,
+      "win": 21,
+      "loss": 21,
+      "win_rate": 0.5,
+      "boost": 1.0,
+      "by_day": {
+        "1": {
+          "win": 21,
+          "loss": 21,
+          "win_rate": 0.5
+        }
+      }
+    },
+    "Double Top|murphy": {
+      "pattern_name": "Double Top",
+      "agent": "murphy",
+      "total": 26,
+      "win": 10,
+      "loss": 16,
+      "win_rate": 0.385,
+      "boost": 0.838,
+      "by_day": {
+        "1": {
+          "win": 10,
+          "loss": 16,
+          "win_rate": 0.385
+        }
+      }
+    },
+    "High ieri|murphy": {
+      "pattern_name": "High ieri",
+      "agent": "murphy",
+      "total": 41,
+      "win": 17,
+      "loss": 24,
+      "win_rate": 0.415,
+      "boost": 0.88,
+      "by_day": {
+        "1": {
+          "win": 17,
+          "loss": 24,
+          "win_rate": 0.415
+        }
+      }
+    },
+    "Resistenza|murphy": {
+      "pattern_name": "Resistenza",
+      "agent": "murphy",
+      "total": 38,
+      "win": 15,
+      "loss": 23,
+      "win_rate": 0.395,
+      "boost": 0.853,
+      "by_day": {
+        "1": {
+          "win": 15,
+          "loss": 23,
+          "win_rate": 0.395
+        }
+      }
+    },
+    "Supporto|elite": {
+      "pattern_name": "Supporto",
+      "agent": "elite",
+      "total": 84,
+      "win": 47,
+      "loss": 37,
+      "win_rate": 0.56,
+      "boost": 1.083,
+      "by_day": {
+        "1": {
+          "win": 47,
+          "loss": 37,
+          "win_rate": 0.56
+        }
+      }
+    },
+    "Low ieri|generale": {
+      "pattern_name": "Low ieri",
+      "agent": "generale",
+      "total": 34,
+      "win": 14,
+      "loss": 20,
+      "win_rate": 0.412,
+      "boost": 0.876,
+      "by_day": {
+        "1": {
+          "win": 14,
+          "loss": 20,
+          "win_rate": 0.412
+        }
+      }
+    },
+    "Double Bottom|generale": {
+      "pattern_name": "Double Bottom",
+      "agent": "generale",
+      "total": 41,
+      "win": 16,
+      "loss": 25,
+      "win_rate": 0.39,
+      "boost": 0.846,
+      "by_day": {
+        "1": {
+          "win": 16,
+          "loss": 25,
+          "win_rate": 0.39
+        }
+      }
+    },
+    "Canale Ribassista|murphy": {
+      "pattern_name": "Canale Ribassista",
+      "agent": "murphy",
+      "total": 11,
+      "win": 5,
+      "loss": 6,
+      "win_rate": 0.455,
+      "boost": 0.936,
+      "by_day": {
+        "1": {
+          "win": 5,
+          "loss": 6,
+          "win_rate": 0.455
+        }
+      }
+    },
+    "Terzo Tocco EMA 10|elite": {
+      "pattern_name": "Terzo Tocco EMA 10",
+      "agent": "elite",
+      "total": 26,
+      "win": 16,
+      "loss": 10,
+      "win_rate": 0.615,
+      "boost": 1.162,
+      "by_day": {
+        "1": {
+          "win": 16,
+          "loss": 10,
+          "win_rate": 0.615
+        }
+      }
+    },
+    "Terzo Tocco EMA 21|elite": {
+      "pattern_name": "Terzo Tocco EMA 21",
+      "agent": "elite",
+      "total": 20,
+      "win": 9,
+      "loss": 11,
+      "win_rate": 0.45,
+      "boost": 0.93,
+      "by_day": {
+        "1": {
+          "win": 9,
+          "loss": 11,
+          "win_rate": 0.45
+        }
+      }
+    },
+    "Terzo Tocco EMA 10|ai": {
+      "pattern_name": "Terzo Tocco EMA 10",
+      "agent": "ai",
+      "total": 31,
+      "win": 16,
+      "loss": 15,
+      "win_rate": 0.516,
+      "boost": 1.023,
+      "by_day": {
+        "1": {
+          "win": 16,
+          "loss": 15,
+          "win_rate": 0.516
+        }
+      }
+    },
+    "Terzo Tocco EMA 21|ai": {
+      "pattern_name": "Terzo Tocco EMA 21",
+      "agent": "ai",
+      "total": 24,
+      "win": 13,
+      "loss": 11,
+      "win_rate": 0.542,
+      "boost": 1.058,
+      "by_day": {
+        "1": {
+          "win": 13,
+          "loss": 11,
+          "win_rate": 0.542
+        }
+      }
+    },
+    "Terzo Tocco EMA 60|ai": {
+      "pattern_name": "Terzo Tocco EMA 60",
+      "agent": "ai",
+      "total": 11,
+      "win": 4,
+      "loss": 7,
+      "win_rate": 0.364,
+      "boost": 0.809,
+      "by_day": {
+        "1": {
+          "win": 4,
+          "loss": 7,
+          "win_rate": 0.364
+        }
+      }
+    },
+    "Finto Breakdown Rialzista|ai": {
+      "pattern_name": "Finto Breakdown Rialzista",
+      "agent": "ai",
+      "total": 10,
+      "win": 8,
+      "loss": 2,
+      "win_rate": 0.8,
+      "boost": 1.42,
+      "by_day": {
+        "1": {
+          "win": 8,
+          "loss": 2,
+          "win_rate": 0.8
+        }
+      }
+    },
+    "Supporto|generale": {
+      "pattern_name": "Supporto",
+      "agent": "generale",
+      "total": 26,
+      "win": 13,
+      "loss": 13,
+      "win_rate": 0.5,
+      "boost": 1.0,
+      "by_day": {
+        "1": {
+          "win": 13,
+          "loss": 13,
+          "win_rate": 0.5
+        }
+      }
+    },
+    "Low ieri|murphy": {
+      "pattern_name": "Low ieri",
+      "agent": "murphy",
+      "total": 32,
+      "win": 15,
+      "loss": 17,
+      "win_rate": 0.469,
+      "boost": 0.956,
+      "by_day": {
+        "1": {
+          "win": 15,
+          "loss": 17,
+          "win_rate": 0.469
+        }
+      }
+    },
+    "Supporto|murphy": {
+      "pattern_name": "Supporto",
+      "agent": "murphy",
+      "total": 51,
+      "win": 27,
+      "loss": 24,
+      "win_rate": 0.529,
+      "boost": 1.041,
+      "by_day": {
+        "1": {
+          "win": 27,
+          "loss": 24,
+          "win_rate": 0.529
+        }
+      }
+    },
+    "Avvicinamento 52w High|elite": {
+      "pattern_name": "Avvicinamento 52w High",
+      "agent": "elite",
+      "total": 20,
+      "win": 10,
+      "loss": 10,
+      "win_rate": 0.5,
+      "boost": 1.0,
+      "by_day": {
+        "1": {
+          "win": 10,
+          "loss": 10,
+          "win_rate": 0.5
+        }
+      }
+    },
+    "Double Bottom|murphy": {
+      "pattern_name": "Double Bottom",
+      "agent": "murphy",
+      "total": 19,
+      "win": 10,
+      "loss": 9,
+      "win_rate": 0.526,
+      "boost": 1.037,
+      "by_day": {
+        "1": {
+          "win": 10,
+          "loss": 9,
+          "win_rate": 0.526
+        }
+      }
+    },
+    "Terzo Tocco EMA 10|generale": {
+      "pattern_name": "Terzo Tocco EMA 10",
+      "agent": "generale",
+      "total": 23,
+      "win": 12,
+      "loss": 11,
+      "win_rate": 0.522,
+      "boost": 1.03,
+      "by_day": {
+        "1": {
+          "win": 12,
+          "loss": 11,
+          "win_rate": 0.522
+        }
+      }
+    },
+    "Terzo Tocco EMA 21|generale": {
+      "pattern_name": "Terzo Tocco EMA 21",
+      "agent": "generale",
+      "total": 15,
+      "win": 8,
+      "loss": 7,
+      "win_rate": 0.533,
+      "boost": 1.047,
+      "by_day": {
+        "1": {
+          "win": 8,
+          "loss": 7,
+          "win_rate": 0.533
+        }
+      }
+    }
+  },
+  "agent_weights": {
+    "generale": {
+      "1": {
+        "win": 35,
+        "loss": 41,
+        "total": 76,
+        "win_rate": 0.461,
+        "boost": 0.945
+      }
+    },
+    "elite": {
+      "1": {
+        "win": 42,
+        "loss": 37,
+        "total": 79,
+        "win_rate": 0.532,
+        "boost": 1.044
+      }
+    },
+    "ai": {
+      "1": {
+        "win": 31,
+        "loss": 33,
+        "total": 64,
+        "win_rate": 0.484,
+        "boost": 0.978
+      }
+    },
+    "murphy": {
+      "1": {
+        "win": 32,
+        "loss": 42,
+        "total": 74,
+        "win_rate": 0.432,
+        "boost": 0.905
+      }
+    }
+  }
+}

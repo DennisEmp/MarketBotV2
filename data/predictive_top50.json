@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-03-20T16:34:28.492035",
+  "macro_ag1": {
+    "timestamp": "2026-03-20T16:17:16.858980",
+    "run_number": 2,
+    "news_raw": 131,
+    "news_filtered": 78,
+    "macro_bias": "risk-off",
+    "sector_boosts": [
+      "defense",
+      "energy",
+      "tech",
+      "gold",
+      "finance"
+    ],
+    "central_banks": {
+      "fed": "hawkish",
+      "ecb": "hawkish"
+    },
+    "risk_level": 8,
+    "top_news": [
+      {
+        "title": "Traders Lift Bets on a Fed Hike This Year as Yields Surge",
+        "source": "bloomberg_markets",
+        "score": 80
+      },
+      {
+        "title": "Work from home, drive slower and don't use gas cookers: IEA advice on weathering the global energy crisis",
+        "source": "cnbc_markets",
+        "score": 70
+      },
+      {
+        "title": "Stocks, Bonds Fall as War Shows No Signs of Easing: Markets Wrap",
+        "source": "bloomberg_markets",
+        "score": 60
+      },
+      {
+        "title": "Gold Set for Worst Week in 4 Decades as War Curbs Rate-Cut Bets",
+        "source": "bloomberg_markets",
+        "score": 60
+      },
+      {
+        "title": "Treasury yields climb as fear grows that Fed rate cuts are off the table",
+        "source": "cnbc_markets",
+        "score": 60
+      },
+      {
+        "title": "Gilts sell off after Bank of England warns of inflation risks",
+        "source": "ft_markets",
+        "score": 60
+      },
+      {
+        "title": "Gold and silver sell-off accelerates as inflation fears grip global markets",
+        "source": "cnbc_markets",
+        "score": 50
+      },
+      {
+        "title": "Fed Rate Hike 'Highly Unlikely,' Citi's Kate Moore Says",
+        "source": "bloomberg_markets",
+        "score": 45
+      },
+      {
+        "title": "Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran\u00e2\u20ac\u2122s ability to enrich uranium",
+        "source": "ft_markets",
+        "score": 45
+      },
+      {
+        "title": "A 20% Stock Rally Makes Ghana World\u00e2\u20ac\u2122s Top Performer Since War",
+        "source": "bloomberg_markets",
+        "score": 40
+      }
+    ],
+    "keywords_count": 54
+  },
+  "universe_analyzed": 400,
+  "validated_candidates": 0,
+  "top50": [],
+  "avg_target_pct": NaN,
+  "success_probability": NaN
+}

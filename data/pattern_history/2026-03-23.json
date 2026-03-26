@@ -1,0 +1,5593 @@
+{
+  "date": "2026-03-23",
+  "timeframe": "1d",
+  "n_tickers": 30,
+  "tickers": {
+    "SMCI": {
+      "price_entry": 20.530000686645508,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 3,
+            "bear_count": 4,
+            "avg_score": 73.0,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 6.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 6.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Testa e Spalle",
+              "type": "bearish",
+              "category": "structural",
+              "score": 87.3,
+              "description": "H&S completato — neckline $28.64 target $22.34",
+              "level": 28.639999389648438
+            },
+            {
+              "name": "Testa e Spalle Inverso",
+              "type": "bullish",
+              "category": "structural",
+              "score": 85.0,
+              "description": "Inverse H&S — neckline $33.64 target $39.53",
+              "level": 33.63999938964844
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 78.5,
+              "description": "Double Bottom a $29.10 — neckline $34.94",
+              "level": 34.939998626708984
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $31.52 — livello chiave",
+              "level": 31.520000457763672
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $29.79 — livello chiave",
+              "level": 29.790000915527344
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $32.04",
+              "level": 32.040000915527344
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 3,
+            "bear_count": 3,
+            "avg_score": 85.4,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Canale Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale ascendente — possibile acquisto sul supporto dinamico",
+              "level": null
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $33.64 — neckline $28.64",
+              "level": 28.639999389648438
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $29.10 — neckline $34.94",
+              "level": 34.939998626708984
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $31.52 — livello chiave",
+              "level": 31.520000457763672
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $29.79 — livello chiave",
+              "level": 29.790000915527344
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $32.04",
+              "level": 32.040000915527344
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 29.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $32.04",
+              "level": 32.040000915527344
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $33.57",
+              "level": 33.57499885559082
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 6.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 6.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 5.11,
+          "current_price": 21.58,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": null,
+            "elite": false,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "BURU": {
+      "price_entry": 0.20589999854564667,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 4,
+            "avg_score": 68.4,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 4.4x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 4.4x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 71.8,
+              "description": "Double Top a $1.07 — neckline $0.85",
+              "level": 0.8500000238418579
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "High ieri a $0.20 — livello chiave",
+              "level": 0.19699999690055847
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $0.17 — livello chiave",
+              "level": 0.17100000381469727
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $0.48",
+              "level": 0.47999998927116394
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 81.2,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $1.07 — neckline $0.85",
+              "level": 0.8500000238418579
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "High ieri a $0.20 — livello chiave",
+              "level": 0.19699999690055847
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.17 — livello chiave",
+              "level": 0.17100000381469727
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $0.48",
+              "level": 0.47999998927116394
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 29.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.48",
+              "level": 0.47999998927116394
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $1.05",
+              "level": 1.0499999523162842
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 4.4x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 4.4x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -9.23,
+          "current_price": 0.19,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": true,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "EQR.AX": {
+      "price_entry": 0.27000001072883606,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 63.3,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "Low ieri a $0.26 — livello chiave",
+              "level": 0.26499998569488525
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $0.30 — livello chiave",
+              "level": 0.30000001192092896
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $0.39",
+              "level": 0.38999998569488525
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 79.2,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $0.26 — livello chiave",
+              "level": 0.26499998569488525
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.30 — livello chiave",
+              "level": 0.30000001192092896
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $0.39",
+              "level": 0.38999998569488525
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 1,
+            "avg_score": 39.7,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.20",
+              "level": 0.20499999821186066
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.10",
+              "level": 0.10000000149011612
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.39",
+              "level": 0.38999998569488525
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 0,
+            "bear_count": 0,
+            "avg_score": 0,
+            "n_patterns": 0
+          },
+          "patterns": []
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 7.41,
+          "current_price": 0.29,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": true,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "QQQ": {
+      "price_entry": 582.0599975585938,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 2,
+            "avg_score": 78.2,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "Low ieri a $587.08 — livello chiave",
+              "level": 587.0800170898438
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 80.5,
+              "description": "Double Bottom a $599.51 — neckline $636.60",
+              "level": 636.5999755859375
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 80.5,
+              "description": "Double Bottom a $593.34 — neckline $616.83",
+              "level": 616.8300170898438
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 78.4,
+              "description": "Double Bottom a $599.51 — neckline $636.60",
+              "level": 636.5999755859375
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "High ieri a $595.80 — livello chiave",
+              "level": 595.7999877929688
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $596.60 — possibile breakdown",
+              "level": 596.5982517028067
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 4,
+            "avg_score": 91.7,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $587.08 — livello chiave",
+              "level": 587.0800170898438
+            },
+            {
+              "name": "Canale Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale discendente — vendita sulla resistenza dinamica",
+              "level": null
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $628.40 — neckline $599.51",
+              "level": 599.5076134954934
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $599.51 — neckline $630.00",
+              "level": 630.0
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "High ieri a $595.80 — livello chiave",
+              "level": 595.7999877929688
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $613.29",
+              "level": 613.2899780273438
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 51.7,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 8.6% dal massimo 52w ($636.60) — monitorare",
+              "level": 636.5999755859375
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 41.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $596.60 — possibile breakdown",
+              "level": 596.5982517028067
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 41.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $601.43 — possibile breakdown",
+              "level": 601.4258640266272
+            },
+            {
+              "name": "Terzo Tocco EMA 60",
+              "type": "bearish",
+              "category": "sr",
+              "score": 41.0,
+              "description": "🔁 Terzo tocco su EMA 60 a $607.99 — possibile breakdown",
+              "level": 607.9899066836939
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 3,
+            "avg_score": 52.5,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 10 a $596.60 — possibile breakdown",
+              "level": 596.5982517028067
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $601.43 — possibile breakdown",
+              "level": 601.4258640266272
+            },
+            {
+              "name": "Terzo Tocco EMA 60",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 60 a $607.99 — possibile breakdown",
+              "level": 607.9899066836939
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 1.02,
+          "current_price": 588.0,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": false,
+            "elite": false,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "TSLA": {
+      "price_entry": 367.9599914550781,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 67.8,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 91.0,
+              "description": "Finto breakdown sotto $395.46 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $378.73 — livello chiave",
+              "level": 378.7300109863281
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $387.27 — livello chiave",
+              "level": 387.2699890136719
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $416.38",
+              "level": 416.3800048828125
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 81.2,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Canale Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale discendente — vendita sulla resistenza dinamica",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $378.73 — livello chiave",
+              "level": 378.7300109863281
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $387.27 — livello chiave",
+              "level": 387.2699890136719
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $416.38",
+              "level": 416.3800048828125
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 52.8,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $395.46 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $416.38",
+              "level": 416.3800048828125
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $420.34",
+              "level": 420.3399963378906
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 1,
+            "bear_count": 0,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $395.46 — inversione long",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 3.5,
+          "current_price": 380.85,
+          "agents_outcome": {
+            "generale": null,
+            "murphy": false,
+            "elite": false,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "DTR.AX": {
+      "price_entry": 0.4950000047683716,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 2,
+            "avg_score": 70.0,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 6.1x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 6.1x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 89.8,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $0.47 — livello chiave",
+              "level": 0.4699999988079071
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $0.41 — livello chiave",
+              "level": 0.41499999165534973
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Supporto orizzontale a $0.33",
+              "level": 0.33000001311302185
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 72.2,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 76.3,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.47 — livello chiave",
+              "level": 0.4699999988079071
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.41 — livello chiave",
+              "level": 0.41499999165534973
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Supporto orizzontale a $0.33",
+              "level": 0.33000001311302185
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 0,
+            "avg_score": 65.9,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 89.8,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 6.6% dal massimo 52w ($0.53) — monitorare",
+              "level": 0.5299999713897705
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.33",
+              "level": 0.33000001311302185
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.28",
+              "level": 0.2750000059604645
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 6.1x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 6.1x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 4.04,
+          "current_price": 0.51,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": true,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "OLAELEC.NS": {
+      "price_entry": 23.31999969482422,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 71.7,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "Low ieri a $23.46 — livello chiave",
+              "level": 23.459999084472656
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 76.8,
+              "description": "Double Bottom a $30.76 — neckline $45.87",
+              "level": 45.869998931884766
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Supporto orizzontale a $22.25",
+              "level": 22.25
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $25.35 — livello chiave",
+              "level": 25.350000381469727
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 87.5,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $23.46 — livello chiave",
+              "level": 23.459999084472656
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $30.76 — neckline $45.87",
+              "level": 45.869998931884766
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Supporto orizzontale a $22.25",
+              "level": 22.25
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $25.35 — livello chiave",
+              "level": 25.350000381469727
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 53.9,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "VCP — Contrazione Volatilità",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "VCP: contrazioni 40.3% → 25.8% → 24.6% → 15.3% con volume in calo — setup pre-breakout Minervini",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 54.0,
+              "description": "Supporto orizzontale a $22.25",
+              "level": 22.25
+            },
+            {
+              "name": "EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 32.2,
+              "description": "EMA 10 a $24.06 — possibile breakdown",
+              "level": 24.055439227866323
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $25.84",
+              "level": 25.84000015258789
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 1,
+            "avg_score": 41.2,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 41.2,
+              "description": "EMA 10 a $24.06 — possibile breakdown",
+              "level": 24.055439227866323
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 0.73,
+          "current_price": 23.49,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": null,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "GTCH": {
+      "price_entry": 0.0001500000071246177,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 2,
+            "avg_score": 71.5,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 91.0,
+              "description": "Finto breakdown sotto $0.00 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Testa e Spalle Inverso",
+              "type": "bullish",
+              "category": "structural",
+              "score": 87.8,
+              "description": "Inverse H&S — neckline $0.00 target $0.00",
+              "level": 0.00019999999494757503
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 79.9,
+              "description": "Double Bottom a $0.00 — neckline $0.00",
+              "level": 0.00019999999494757503
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $0.00 — livello chiave",
+              "level": 0.00019999999494757503
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $0.00 — livello chiave",
+              "level": 9.999999747378752e-05
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $0.00",
+              "level": 0.00019999999494757503
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 5,
+            "avg_score": 85.4,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $0.00 — neckline $0.00",
+              "level": 9.999999747378752e-05
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $0.00 — neckline $0.00",
+              "level": 9.999999747378752e-05
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $0.00 — neckline $0.00",
+              "level": 4.999999873689376e-05
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.00 — livello chiave",
+              "level": 0.00019999999494757503
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.00 — livello chiave",
+              "level": 9.999999747378752e-05
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $0.00",
+              "level": 0.00019999999494757503
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 54.8,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $0.00 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.00",
+              "level": 9.999999747378752e-05
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.00",
+              "level": 4.999999873689376e-05
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.00",
+              "level": 0.00019999999494757503
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 1,
+            "bear_count": 0,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $0.00 — inversione long",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 33.33,
+          "current_price": 0.0,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": false,
+            "elite": true,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "MU": {
+      "price_entry": 422.8800048828125,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 82.7,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakout Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 90.8,
+              "description": "Finto breakout sopra $443.72 — inversione short",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "Low ieri a $421.11 — livello chiave",
+              "level": 421.1099853515625
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $419.47 — possibile rimbalzo",
+              "level": 419.4729729396845
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $430.33 — possibile breakdown",
+              "level": 430.3296281961404
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 87.5,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $421.11 — livello chiave",
+              "level": 421.1099853515625
+            },
+            {
+              "name": "Canale Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale ascendente — possibile acquisto sul supporto dinamico",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Resistenza orizzontale a $437.83",
+              "level": 437.8300018310547
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $457.22 — livello chiave",
+              "level": 457.2200012207031
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 1,
+            "avg_score": 62.1,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 10.3% dal massimo 52w ($471.34) — monitorare",
+              "level": 471.3399963378906
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 72.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $419.47 — possibile rimbalzo",
+              "level": 419.4729729396845
+            },
+            {
+              "name": "Finto Breakout Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 65.0,
+              "description": "Finto breakout sopra $443.72 — inversione short",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $363.90",
+              "level": 363.8999938964844
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $357.67",
+              "level": 357.6700134277344
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 70.8,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakout Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakout sopra $443.72 — inversione short",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $419.47 — possibile rimbalzo",
+              "level": 419.4729729396845
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 10 a $430.33 — possibile breakdown",
+              "level": 430.3296281961404
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -4.38,
+          "current_price": 404.35,
+          "agents_outcome": {
+            "generale": null,
+            "murphy": null,
+            "elite": false,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "ALIT": {
+      "price_entry": 0.6822999715805054,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 1,
+            "avg_score": 66.7,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "High ieri a $0.69 — livello chiave",
+              "level": 0.6949999928474426
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Supporto orizzontale a $0.65",
+              "level": 0.6499999761581421
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $0.63 — livello chiave",
+              "level": 0.6340000033378601
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 1,
+            "avg_score": 83.3,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $0.69 — livello chiave",
+              "level": 0.6949999928474426
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Supporto orizzontale a $0.65",
+              "level": 0.6499999761581421
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.63 — livello chiave",
+              "level": 0.6340000033378601
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 37.5,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 54.0,
+              "description": "Supporto orizzontale a $0.65",
+              "level": 0.6499999761581421
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.97",
+              "level": 0.9739999771118164
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $1.00",
+              "level": 0.9990000128746033
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 0,
+            "bear_count": 0,
+            "avg_score": 0,
+            "n_patterns": 0
+          },
+          "patterns": []
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -1.38,
+          "current_price": 0.67,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": true,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "DHARAN.NS": {
+      "price_entry": 0.12999999523162842,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 64.6,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 2.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 88.4,
+              "description": "Volume 2.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $0.15 — livello chiave",
+              "level": 0.15000000596046448
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $0.14 — livello chiave",
+              "level": 0.14000000059604645
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $0.18",
+              "level": 0.18000000715255737
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 70.8,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.15 — livello chiave",
+              "level": 0.15000000596046448
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.14 — livello chiave",
+              "level": 0.14000000059604645
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $0.18",
+              "level": 0.18000000715255737
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 29.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.18",
+              "level": 0.18000000715255737
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.20",
+              "level": 0.20000000298023224
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 2.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 2.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 0.0,
+          "current_price": 0.13,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": false,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "IDBI.NS": {
+      "price_entry": 67.38999938964844,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 5,
+            "avg_score": 69.6,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 4.3x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 4.3x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Three Pushes to High",
+              "type": "bearish",
+              "category": "structural",
+              "score": 82.8,
+              "description": "Three Pushes to High — momentum in calo, possibile inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 74.6,
+              "description": "Double Top a $118.38 — neckline $94.15",
+              "level": 94.1500015258789
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $74.70 — livello chiave",
+              "level": 74.69999694824219
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $70.76 — livello chiave",
+              "level": 70.76000213623047
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $100.20",
+              "level": 100.19999694824219
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 78.1,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $118.38 — neckline $94.15",
+              "level": 94.1500015258789
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $74.70 — livello chiave",
+              "level": 74.69999694824219
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $70.76 — livello chiave",
+              "level": 70.76000213623047
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $100.20",
+              "level": 100.19999694824219
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 29.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $100.20",
+              "level": 100.19999694824219
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $103.00",
+              "level": 103.0
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 97.6,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 4.3x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 4.3x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Three Pushes to High",
+              "type": "bearish",
+              "category": "structural",
+              "score": 95.2,
+              "description": "Three Pushes to High — momentum in calo, possibile inversione ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -0.33,
+          "current_price": 67.17,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": true,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "BMNR": {
+      "price_entry": 20.940000534057617,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 2,
+            "avg_score": 79.3,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 91.5,
+              "description": "Finto breakdown sotto $20.87 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Hammer",
+              "type": "bullish",
+              "category": "candle",
+              "score": 84.8,
+              "description": "Hammer su candela 79 — potenziale rimbalzo",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $21.28 — possibile breakdown",
+              "level": 21.27545363805603
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "High ieri a $21.38 — livello chiave",
+              "level": 21.3799991607666
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $20.45 — livello chiave",
+              "level": 20.450000762939453
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 81.9,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Canale Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale discendente — vendita sulla resistenza dinamica",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "High ieri a $21.38 — livello chiave",
+              "level": 21.3799991607666
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $20.45 — livello chiave",
+              "level": 20.450000762939453
+            },
+            {
+              "name": "Hammer",
+              "type": "bullish",
+              "category": "candle",
+              "score": 72.0,
+              "description": "Hammer su candela 79 — potenziale rimbalzo",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $22.17",
+              "level": 22.170000076293945
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 1,
+            "avg_score": 64.3,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $20.87 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Hammer",
+              "type": "bullish",
+              "category": "candle",
+              "score": 84.8,
+              "description": "Hammer su candela 79 — potenziale rimbalzo",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 46.8,
+              "description": "🔁 Terzo tocco su EMA 10 a $21.28 — possibile breakdown",
+              "level": 21.27545363805603
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $18.65",
+              "level": 18.649999618530273
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $17.19",
+              "level": 17.190000534057617
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 70.8,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $20.87 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $21.28 — possibile breakdown",
+              "level": 21.27545363805603
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $21.27 — possibile breakdown",
+              "level": 21.26638517965559
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 1.58,
+          "current_price": 21.27,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": false,
+            "elite": true,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "SLV": {
+      "price_entry": 61.52000045776367,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 66.2,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "Low ieri a $60.85 — livello chiave",
+              "level": 60.849998474121094
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $65.74 — livello chiave",
+              "level": 65.73999786376953
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $71.23",
+              "level": 71.2300033569336
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 75.2,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $60.85 — livello chiave",
+              "level": 60.849998474121094
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $65.74 — livello chiave",
+              "level": 65.73999786376953
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 63.5,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $71.23",
+              "level": 71.2300033569336
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 44.4,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $71.23",
+              "level": 71.2300033569336
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $81.28",
+              "level": 81.27999877929688
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 0,
+            "bear_count": 0,
+            "avg_score": 0,
+            "n_patterns": 0
+          },
+          "patterns": []
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 1.54,
+          "current_price": 62.47,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": false,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "NFE": {
+      "price_entry": 0.7851999998092651,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 5,
+            "avg_score": 82.5,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 90.8,
+              "description": "Finto breakdown sotto $1.08 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 3.4x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 3.4x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 4.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 4.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 89.8,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 89.2,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "Triangolo Discendente",
+              "type": "bearish",
+              "category": "structural",
+              "score": 68.0,
+              "description": "Triangolo discendente — supporto $1.08, breakdown ribassista probabile",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $0.91 — livello chiave",
+              "level": 0.9070000052452087
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 5,
+            "avg_score": 76.6,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Triangolo Discendente",
+              "type": "bearish",
+              "category": "structural",
+              "score": 95.2,
+              "description": "Triangolo discendente — supporto $1.08, breakdown ribassista probabile",
+              "level": null
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 76.3,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 75.9,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.91 — livello chiave",
+              "level": 0.9070000052452087
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.71 — livello chiave",
+              "level": 0.7099999785423279
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $1.29",
+              "level": 1.2899999618530273
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 58.3,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $1.08 — inversione long",
+              "level": null
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 58.3,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $1.29",
+              "level": 1.2899999618530273
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $1.39",
+              "level": 1.3899999856948853
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Divergenza RSI Rialzista",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Price lower low, RSI higher low — momentum in recupero, inversione rialzista probabile",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 3.4x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 3.4x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 4.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 4.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Finto Breakdown Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakdown sotto $1.08 — inversione long",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 1.95,
+          "current_price": 0.8,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": false,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "F": {
+      "price_entry": 11.520000457763672,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 4,
+            "avg_score": 77.0,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "Low ieri a $11.48 — livello chiave",
+              "level": 11.479999542236328
+            },
+            {
+              "name": "Testa e Spalle",
+              "type": "bearish",
+              "category": "structural",
+              "score": 84.6,
+              "description": "H&S completato — neckline $12.92 target $11.50",
+              "level": 12.920071350187722
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "High ieri a $11.75 — livello chiave",
+              "level": 11.75
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 75.5,
+              "description": "Double Bottom a $12.92 — neckline $14.34",
+              "level": 14.344643138372717
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 71.6,
+              "description": "Double Top a $13.84 — neckline $12.92",
+              "level": 12.920071350187722
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $11.95 — possibile breakdown",
+              "level": 11.953484971805864
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 3,
+            "bear_count": 3,
+            "avg_score": 93.8,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $11.75 — livello chiave",
+              "level": 11.75
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $11.48 — livello chiave",
+              "level": 11.479999542236328
+            },
+            {
+              "name": "Canale Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale ascendente — possibile acquisto sul supporto dinamico",
+              "level": null
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $13.84 — neckline $12.92",
+              "level": 12.920071350187722
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $12.92 — neckline $14.34",
+              "level": 14.344643138372717
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $13.84",
+              "level": 13.840106853684834
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 3,
+            "avg_score": 31.2,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 35.1,
+              "description": "🔁 Terzo tocco su EMA 10 a $11.95 — possibile breakdown",
+              "level": 11.953484971805864
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $13.84",
+              "level": 13.840106853684834
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $13.94",
+              "level": 13.93903624916077
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 72.5,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Divergenza RSI Ribassista",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Price higher high, RSI lower high — momentum in indebolimento, inversione ribassista probabile",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $11.95 — possibile breakdown",
+              "level": 11.953484971805864
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 2.08,
+          "current_price": 11.76,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": null,
+            "elite": false,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "VG": {
+      "price_entry": 15.8100004196167,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 67.0,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 3.2x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 3.2x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $16.81 — livello chiave",
+              "level": 16.809999465942383
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $13.83 — livello chiave",
+              "level": 13.829999923706055
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Supporto orizzontale a $8.54",
+              "level": 8.538251858695919
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 75.2,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Canale Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale ascendente — possibile acquisto sul supporto dinamico",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $16.81 — livello chiave",
+              "level": 16.809999465942383
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $13.83 — livello chiave",
+              "level": 13.829999923706055
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 63.5,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Supporto orizzontale a $8.54",
+              "level": 8.538251858695919
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 0,
+            "avg_score": 62.1,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 5.9% dal massimo 52w ($16.81) — monitorare",
+              "level": 16.809999465942383
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $8.54",
+              "level": 8.538251858695919
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $6.63",
+              "level": 6.630875922082008
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 3.2x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 3.2x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -0.06,
+          "current_price": 15.8,
+          "agents_outcome": {
+            "generale": null,
+            "murphy": false,
+            "elite": false,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "IAUX": {
+      "price_entry": 1.2699999809265137,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 4,
+            "avg_score": 75.0,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 6.2x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 6.2x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 4.8x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 4.8x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 89.8,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $1.23 — livello chiave",
+              "level": 1.2300000190734863
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $1.35 — livello chiave",
+              "level": 1.350000023841858
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $1.60",
+              "level": 1.600000023841858
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 80.3,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Canale Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale ascendente — possibile acquisto sul supporto dinamico",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $1.23 — livello chiave",
+              "level": 1.2300000190734863
+            },
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 76.3,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $1.35 — livello chiave",
+              "level": 1.350000023841858
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $1.60",
+              "level": 1.600000023841858
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 3,
+            "avg_score": 38.9,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Bearish Engulfing",
+              "type": "bearish",
+              "category": "candle",
+              "score": 58.3,
+              "description": "Bearish Engulfing — inversione ribassista forte",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $1.60",
+              "level": 1.600000023841858
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $1.95",
+              "level": 1.9500000476837158
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 1,
+            "bear_count": 1,
+            "avg_score": 100.0,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 6.2x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 6.2x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 4.8x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 4.8x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 3.15,
+          "current_price": 1.31,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": false,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "IDEA.NS": {
+      "price_entry": 8.699999809265137,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 60.0,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $9.05 — livello chiave",
+              "level": 9.050000190734863
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $9.45 — livello chiave",
+              "level": 9.449999809265137
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $11.90",
+              "level": 11.899999618530273
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 75.0,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $9.05 — livello chiave",
+              "level": 9.050000190734863
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $9.45 — livello chiave",
+              "level": 9.449999809265137
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $11.90",
+              "level": 11.899999618530273
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 29.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $11.90",
+              "level": 11.899999618530273
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $12.52",
+              "level": 12.520000457763672
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 0,
+            "bear_count": 0,
+            "avg_score": 0,
+            "n_patterns": 0
+          },
+          "patterns": []
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 2.41,
+          "current_price": 8.91,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": false,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "LBGJ": {
+      "price_entry": 0.030400000512599945,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 4,
+            "avg_score": 70.8,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 11.2x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 11.2x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 4.5x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 4.5x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $0.04 — livello chiave",
+              "level": 0.039000000804662704
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $0.03 — livello chiave",
+              "level": 0.02800000086426735
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $0.80",
+              "level": 0.7990000247955322
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 69.0,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.04 — livello chiave",
+              "level": 0.039000000804662704
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.03 — livello chiave",
+              "level": 0.02800000086426735
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 63.5,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $0.80",
+              "level": 0.7990000247955322
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 44.4,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.80",
+              "level": 0.7990000247955322
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $0.89",
+              "level": 0.8899999856948853
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 0,
+            "bear_count": 2,
+            "avg_score": 100.0,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 11.2x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 11.2x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 4.5x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 4.5x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -14.14,
+          "current_price": 0.03,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": true,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "VSNT": {
+      "price_entry": 36.22999954223633,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 75.0,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "High ieri a $35.79 — livello chiave",
+              "level": 35.790000915527344
+            },
+            {
+              "name": "EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "EMA 10 a $36.37 — possibile breakdown",
+              "level": 36.36899261301816
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $34.62 — livello chiave",
+              "level": 34.619998931884766
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 87.5,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $35.79 — livello chiave",
+              "level": 35.790000915527344
+            },
+            {
+              "name": "Canale Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale discendente — vendita sulla resistenza dinamica",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $34.62 — livello chiave",
+              "level": 34.619998931884766
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $38.65",
+              "level": 38.650001525878906
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 0,
+            "avg_score": 52.5,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "EMA 60",
+              "type": "bullish",
+              "category": "sr",
+              "score": 58.5,
+              "description": "EMA 60 a $35.84 — possibile rimbalzo",
+              "level": 35.84441098717807
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 54.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $35.32 — possibile rimbalzo",
+              "level": 35.319765426106265
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $31.92",
+              "level": 31.920000076293945
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 1,
+            "avg_score": 50.0,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 56.2,
+              "description": "EMA 10 a $36.37 — possibile breakdown",
+              "level": 36.36899261301816
+            },
+            {
+              "name": "EMA 60",
+              "type": "bullish",
+              "category": "sr",
+              "score": 48.8,
+              "description": "EMA 60 a $35.84 — possibile rimbalzo",
+              "level": 35.84441098717807
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $35.32 — possibile rimbalzo",
+              "level": 35.319765426106265
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 1.02,
+          "current_price": 36.6,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": true,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "SATL": {
+      "price_entry": 3.5899999141693115,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 69.0,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 4.2x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 4.2x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 84.8,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $3.37 — livello chiave",
+              "level": 3.369999885559082
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "Low ieri a $3.00 — livello chiave",
+              "level": 3.0
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 50.0,
+              "description": "Resistenza orizzontale a $4.00",
+              "level": 3.999000072479248
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 76.9,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Canale Rialzista",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale ascendente — possibile acquisto sul supporto dinamico",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $3.37 — livello chiave",
+              "level": 3.369999885559082
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $3.00 — livello chiave",
+              "level": 3.0
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 72.0,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $4.00",
+              "level": 3.999000072479248
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 43.6,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 55.1,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $3.28",
+              "level": 3.2750000953674316
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $2.93",
+              "level": 2.930000066757202
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $4.00",
+              "level": 3.999000072479248
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 1,
+            "bear_count": 0,
+            "avg_score": 100.0,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 4.2x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 4.2x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 38.16,
+          "current_price": 4.96,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": null,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "AVS": {
+      "price_entry": 10.355199813842773,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 2,
+            "avg_score": 77.7,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "High ieri a $10.41 — livello chiave",
+              "level": 10.40999984741211
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 80.7,
+              "description": "Double Bottom a $9.06 — neckline $10.94",
+              "level": 10.9399995803833
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 80.7,
+              "description": "Double Bottom a $9.14 — neckline $10.49",
+              "level": 10.489999771118164
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 77.7,
+              "description": "Double Bottom a $9.06 — neckline $10.94",
+              "level": 10.9399995803833
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Resistenza orizzontale a $10.49",
+              "level": 10.489999771118164
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $9.94 — livello chiave",
+              "level": 9.9399995803833
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 2,
+            "avg_score": 91.2,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $10.41 — livello chiave",
+              "level": 10.40999984741211
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $9.06 — neckline $10.94",
+              "level": 10.9399995803833
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $9.06 — neckline $10.94",
+              "level": 10.9399995803833
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $9.14 — neckline $10.49",
+              "level": 10.489999771118164
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Resistenza orizzontale a $10.49",
+              "level": 10.489999771118164
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $9.94 — livello chiave",
+              "level": 9.9399995803833
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 63.5,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 0,
+            "avg_score": 65.9,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 5.3% dal massimo 52w ($10.94) — monitorare",
+              "level": 10.9399995803833
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.8,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 63.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $9.98 — possibile rimbalzo",
+              "level": 9.978528256279754
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 63.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $9.89 — possibile rimbalzo",
+              "level": 9.890541663365685
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $9.57",
+              "level": 9.569999694824219
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 0,
+            "avg_score": 52.5,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 10 a $9.98 — possibile rimbalzo",
+              "level": 9.978528256279754
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $9.89 — possibile rimbalzo",
+              "level": 9.890541663365685
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -4.01,
+          "current_price": 9.94,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": false,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "COCH": {
+      "price_entry": 0.7764000296592712,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 4,
+            "avg_score": 77.1,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 3.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 90.0,
+              "description": "Volume 3.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 2.7x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 88.0,
+              "description": "Volume 2.7x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 84.2,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.2,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 73.0,
+              "description": "Double Top a $0.87 — neckline $0.38",
+              "level": 0.38100001215934753
+            },
+            {
+              "name": "EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 65.0,
+              "description": "EMA 10 a $0.79 — possibile breakdown",
+              "level": 0.7874716845074261
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 65.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $0.75 — possibile rimbalzo",
+              "level": 0.7484725425201346
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 4,
+            "avg_score": 74.5,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $0.87 — neckline $0.38",
+              "level": 0.38100001215934753
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $0.90 — livello chiave",
+              "level": 0.9049999713897705
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $0.82 — livello chiave",
+              "level": 0.824999988079071
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 71.6,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 63.1,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $0.87",
+              "level": 0.8729999959468842
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 55.5,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Inside Bar",
+              "type": "neutral",
+              "category": "candle",
+              "score": 74.2,
+              "description": "Inside Bar — compressione, attesa esplosione volatilità",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 58.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $0.75 — possibile rimbalzo",
+              "level": 0.7484725425201346
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 54.8,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.66",
+              "level": 0.6600000262260437
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $0.65",
+              "level": 0.6520000100135803
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 74.4,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Volume Spike 2.7x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 2.7x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 3.9x — Distribuzione Istituzionale",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 3.9x la media a 20 sessioni — vendite istituzionali, bias ribassista",
+              "level": null
+            },
+            {
+              "name": "EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 48.8,
+              "description": "EMA 10 a $0.79 — possibile breakdown",
+              "level": 0.7874716845074261
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 48.8,
+              "description": "🔁 Terzo tocco su EMA 21 a $0.75 — possibile rimbalzo",
+              "level": 0.7484725425201346
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -3.37,
+          "current_price": 0.75,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": false,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "KLAC": {
+      "price_entry": 1498.6700439453125,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 1,
+            "avg_score": 76.1,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "High ieri a $1518.00 — livello chiave",
+              "level": 1518.0
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $1470.70 — possibile rimbalzo",
+              "level": 1470.6995444383747
+            },
+            {
+              "name": "Triangolo Simmetrico",
+              "type": "neutral",
+              "category": "structural",
+              "score": 74.3,
+              "description": "Triangolo simmetrico — breakout atteso verso rialzo",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $1464.36 — possibile rimbalzo",
+              "level": 1464.363825633772
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 84.4,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $1518.00 — livello chiave",
+              "level": 1518.0
+            },
+            {
+              "name": "Triangolo Simmetrico",
+              "type": "neutral",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Triangolo simmetrico — breakout atteso verso rialzo",
+              "level": null
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $1420.29 — livello chiave",
+              "level": 1420.2900390625
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Resistenza orizzontale a $1578.32",
+              "level": 1578.3189253497953
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 0,
+            "avg_score": 65.9,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 11.4% dal massimo 52w ($1691.15) — monitorare",
+              "level": 1691.152483982144
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 72.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $1470.70 — possibile rimbalzo",
+              "level": 1470.6995444383747
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 63.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $1464.36 — possibile rimbalzo",
+              "level": 1464.363825633772
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $1321.02",
+              "level": 1321.02001953125
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 2,
+            "bear_count": 0,
+            "avg_score": 56.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $1470.70 — possibile rimbalzo",
+              "level": 1470.6995444383747
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $1464.36 — possibile rimbalzo",
+              "level": 1464.363825633772
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 0.85,
+          "current_price": 1511.43,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": false,
+            "elite": true,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "OCGN": {
+      "price_entry": 2.0399999618530273,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 2,
+            "avg_score": 72.2,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Three Pushes to High",
+              "type": "bearish",
+              "category": "structural",
+              "score": 83.4,
+              "description": "Three Pushes to High — momentum in calo, possibile inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 77.7,
+              "description": "Double Bottom a $1.32 — neckline $1.96",
+              "level": 1.9600000381469727
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 77.3,
+              "description": "Double Bottom a $1.32 — neckline $1.96",
+              "level": 1.9600000381469727
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Low ieri a $2.14 — livello chiave",
+              "level": 2.140000104904175
+            },
+            {
+              "name": "EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 65.0,
+              "description": "EMA 21 a $2.01 — possibile rimbalzo",
+              "level": 2.009372478995431
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "High ieri a $2.30 — livello chiave",
+              "level": 2.299999952316284
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 4,
+            "bear_count": 1,
+            "avg_score": 85.0,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $1.32 — neckline $1.96",
+              "level": 1.9600000381469727
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $1.32 — neckline $1.96",
+              "level": 1.9600000381469727
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $2.14 — livello chiave",
+              "level": 2.140000104904175
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "High ieri a $2.30 — livello chiave",
+              "level": 2.299999952316284
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 62.5,
+              "description": "Supporto orizzontale a $1.54",
+              "level": 1.5399999618530273
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 0,
+            "avg_score": 49.5,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 58.5,
+              "description": "EMA 21 a $2.01 — possibile rimbalzo",
+              "level": 2.009372478995431
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $1.54",
+              "level": 1.5399999618530273
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $1.47",
+              "level": 1.4700000286102295
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 1,
+            "bear_count": 1,
+            "avg_score": 72.3,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Three Pushes to High",
+              "type": "bearish",
+              "category": "structural",
+              "score": 95.9,
+              "description": "Three Pushes to High — momentum in calo, possibile inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 48.8,
+              "description": "EMA 21 a $2.01 — possibile rimbalzo",
+              "level": 2.009372478995431
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 2.94,
+          "current_price": 2.1,
+          "agents_outcome": {
+            "generale": true,
+            "murphy": true,
+            "elite": true,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "CAL": {
+      "price_entry": 10.729999542236328,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 3,
+            "bear_count": 3,
+            "avg_score": 77.2,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "Testa e Spalle",
+              "type": "bearish",
+              "category": "structural",
+              "score": 85.3,
+              "description": "H&S completato — neckline $11.94 target $9.40",
+              "level": 11.9399995803833
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 84.8,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Hammer",
+              "type": "bullish",
+              "category": "candle",
+              "score": 84.5,
+              "description": "Hammer su candela 78 — potenziale rimbalzo",
+              "level": null
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 76.8,
+              "description": "Double Bottom a $11.94 — neckline $14.48",
+              "level": 14.479999542236328
+            },
+            {
+              "name": "Triangolo Simmetrico",
+              "type": "neutral",
+              "category": "structural",
+              "score": 73.8,
+              "description": "Triangolo simmetrico — breakout atteso verso ribasso",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "High ieri a $11.02 — livello chiave",
+              "level": 11.020000457763672
+            },
+            {
+              "name": "EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 65.0,
+              "description": "EMA 21 a $10.60 — possibile rimbalzo",
+              "level": 10.60264574558604
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 3,
+            "bear_count": 4,
+            "avg_score": 86.6,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "Double Top",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Top a $13.79 — neckline $11.94",
+              "level": 11.9399995803833
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $11.94 — neckline $14.48",
+              "level": 14.479999542236328
+            },
+            {
+              "name": "Testa e Spalle",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "H&S completato — neckline $11.94 target $9.40",
+              "level": 11.9399995803833
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "High ieri a $11.02 — livello chiave",
+              "level": 11.020000457763672
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Low ieri a $9.51 — livello chiave",
+              "level": 9.510000228881836
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 72.0,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Hammer",
+              "type": "bullish",
+              "category": "candle",
+              "score": 71.8,
+              "description": "Hammer su candela 78 — potenziale rimbalzo",
+              "level": null
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 51.3,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Hammer",
+              "type": "bullish",
+              "category": "candle",
+              "score": 84.5,
+              "description": "Hammer su candela 78 — potenziale rimbalzo",
+              "level": null
+            },
+            {
+              "name": "EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 58.5,
+              "description": "EMA 21 a $10.60 — possibile rimbalzo",
+              "level": 10.60264574558604
+            },
+            {
+              "name": "Shooting Star",
+              "type": "bearish",
+              "category": "candle",
+              "score": 55.1,
+              "description": "Shooting Star — potenziale inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $13.29",
+              "level": 13.289999961853027
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 29.2,
+              "description": "Resistenza orizzontale a $13.70",
+              "level": 13.703322984862847
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 1,
+            "bear_count": 0,
+            "avg_score": 48.8,
+            "n_patterns": 1
+          },
+          "patterns": [
+            {
+              "name": "EMA 21",
+              "type": "bullish",
+              "category": "sr",
+              "score": 48.8,
+              "description": "EMA 21 a $10.60 — possibile rimbalzo",
+              "level": 10.60264574558604
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 7.36,
+          "current_price": 11.52,
+          "agents_outcome": {
+            "generale": null,
+            "murphy": false,
+            "elite": false,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "CLDX": {
+      "price_entry": 30.899999618530273,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 3,
+            "bear_count": 4,
+            "avg_score": 82.6,
+            "n_patterns": 7
+          },
+          "patterns": [
+            {
+              "name": "Finto Breakout Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 90.8,
+              "description": "Finto breakout sopra $30.52 — inversione short",
+              "level": null
+            },
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 89.5,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 2.7x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 89.2,
+              "description": "Volume 2.7x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Three Pushes to High",
+              "type": "bearish",
+              "category": "structural",
+              "score": 84.2,
+              "description": "Three Pushes to High — momentum in calo, possibile inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "High ieri a $30.45 — livello chiave",
+              "level": 30.450000762939453
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 74.2,
+              "description": "Double Bottom a $24.97 — neckline $27.92",
+              "level": 27.920000076293945
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Resistenza orizzontale a $31.31",
+              "level": 31.309999465942383
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 87.7,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $30.45 — livello chiave",
+              "level": 30.450000762939453
+            },
+            {
+              "name": "Double Bottom",
+              "type": "bullish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Double Bottom a $24.97 — neckline $27.92",
+              "level": 27.920000076293945
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Resistenza orizzontale a $31.31",
+              "level": 31.309999465942383
+            },
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 76.1,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 75.0,
+              "description": "Resistenza orizzontale a $31.99",
+              "level": 31.989999771118164
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 5,
+            "bear_count": 1,
+            "avg_score": 63.7,
+            "n_patterns": 6
+          },
+          "patterns": [
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 89.5,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "Avvicinamento 52w High",
+              "type": "bullish",
+              "category": "structural",
+              "score": 83.7,
+              "description": "A 3.4% dal massimo 52w ($31.99) — monitorare",
+              "level": 31.989999771118164
+            },
+            {
+              "name": "Finto Breakout Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 65.0,
+              "description": "Finto breakout sopra $30.52 — inversione short",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 54.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $29.85 — possibile rimbalzo",
+              "level": 29.847496960807188
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $28.58",
+              "level": 28.579999923706055
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $25.15",
+              "level": 25.149999618530273
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 2,
+            "bear_count": 3,
+            "avg_score": 88.4,
+            "n_patterns": 5
+          },
+          "patterns": [
+            {
+              "name": "Divergenza RSI Ribassista",
+              "type": "bearish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Price higher high, RSI lower high — momentum in indebolimento, inversione ribassista probabile",
+              "level": null
+            },
+            {
+              "name": "Volume Spike 2.7x — Accumulazione Istituzionale",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Volume 2.7x la media a 20 sessioni — acquisti istituzionali, bias rialzista",
+              "level": null
+            },
+            {
+              "name": "Finto Breakout Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Finto breakout sopra $30.52 — inversione short",
+              "level": null
+            },
+            {
+              "name": "Three Pushes to High",
+              "type": "bearish",
+              "category": "structural",
+              "score": 96.8,
+              "description": "Three Pushes to High — momentum in calo, possibile inversione ribassista",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $29.85 — possibile rimbalzo",
+              "level": 29.847496960807188
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 2.91,
+          "current_price": 31.8,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": true,
+            "ai": false
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "JKHY": {
+      "price_entry": 165.3800048828125,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 87.5,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $166.24 — possibile breakdown",
+              "level": 166.239505971031
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 90.0,
+              "description": "🔁 Terzo tocco su EMA 21 a $166.51 — possibile breakdown",
+              "level": 166.5147141529304
+            },
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 89.8,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "Supporto orizzontale a $164.79",
+              "level": 164.7910119652992
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 1,
+            "avg_score": 94.1,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Supporto orizzontale a $164.79",
+              "level": 164.7910119652992
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "High ieri a $168.00 — livello chiave",
+              "level": 168.0
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 100.0,
+              "description": "Low ieri a $163.67 — livello chiave",
+              "level": 163.6699981689453
+            },
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 76.3,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 2,
+            "bear_count": 2,
+            "avg_score": 66.8,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Bullish Engulfing",
+              "type": "bullish",
+              "category": "candle",
+              "score": 89.8,
+              "description": "Bullish Engulfing — inversione rialzista forte",
+              "level": null
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 72.0,
+              "description": "Supporto orizzontale a $164.79",
+              "level": 164.7910119652992
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.6,
+              "description": "🔁 Terzo tocco su EMA 10 a $166.24 — possibile breakdown",
+              "level": 166.239505971031
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.6,
+              "description": "🔁 Terzo tocco su EMA 21 a $166.51 — possibile breakdown",
+              "level": 166.5147141529304
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 71.9,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Divergenza RSI Rialzista",
+              "type": "bullish",
+              "category": "prediction",
+              "score": 100.0,
+              "description": "Price lower low, RSI higher low — momentum in recupero, inversione rialzista probabile",
+              "level": null
+            },
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bearish",
+              "category": "sr",
+              "score": 67.5,
+              "description": "🔁 Terzo tocco su EMA 10 a $166.24 — possibile breakdown",
+              "level": 166.239505971031
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 67.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $166.51 — possibile breakdown",
+              "level": 166.5147141529304
+            },
+            {
+              "name": "Terzo Tocco EMA 60",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 60 a $170.23 — possibile breakdown",
+              "level": 170.23304971766564
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": -1.26,
+          "current_price": 163.3,
+          "agents_outcome": {
+            "generale": null,
+            "murphy": false,
+            "elite": null,
+            "ai": true
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    },
+    "IT": {
+      "price_entry": 161.41000366210938,
+      "timeframe": "1d",
+      "date": "2026-03-23",
+      "agents": {
+        "generale": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 2,
+            "avg_score": 73.3,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 80.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $161.19 — possibile rimbalzo",
+              "level": 161.19191515859058
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "Resistenza orizzontale a $164.47",
+              "level": 164.47000122070312
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 70.0,
+              "description": "High ieri a $165.04 — livello chiave",
+              "level": 165.0399932861328
+            }
+          ]
+        },
+        "murphy": {
+          "bias": {
+            "direction": "bearish",
+            "bull_count": 1,
+            "bear_count": 3,
+            "avg_score": 90.6,
+            "n_patterns": 4
+          },
+          "patterns": [
+            {
+              "name": "Canale Ribassista",
+              "type": "bearish",
+              "category": "structural",
+              "score": 100.0,
+              "description": "Canale discendente — vendita sulla resistenza dinamica",
+              "level": null
+            },
+            {
+              "name": "Resistenza",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Resistenza orizzontale a $164.47",
+              "level": 164.47000122070312
+            },
+            {
+              "name": "High ieri",
+              "type": "bearish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "High ieri a $165.04 — livello chiave",
+              "level": 165.0399932861328
+            },
+            {
+              "name": "Low ieri",
+              "type": "bullish",
+              "category": "sr",
+              "score": 87.5,
+              "description": "Low ieri a $156.48 — livello chiave",
+              "level": 156.47999572753906
+            }
+          ]
+        },
+        "elite": {
+          "bias": {
+            "direction": "bullish",
+            "bull_count": 3,
+            "bear_count": 0,
+            "avg_score": 57.0,
+            "n_patterns": 3
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 72.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $161.19 — possibile rimbalzo",
+              "level": 161.19191515859058
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 54.0,
+              "description": "Supporto orizzontale a $154.97",
+              "level": 154.97000122070312
+            },
+            {
+              "name": "Supporto",
+              "type": "bullish",
+              "category": "sr",
+              "score": 45.0,
+              "description": "Supporto orizzontale a $143.55",
+              "level": 143.5500030517578
+            }
+          ]
+        },
+        "ai": {
+          "bias": {
+            "direction": "neutral",
+            "bull_count": 1,
+            "bear_count": 1,
+            "avg_score": 56.2,
+            "n_patterns": 2
+          },
+          "patterns": [
+            {
+              "name": "Terzo Tocco EMA 10",
+              "type": "bullish",
+              "category": "sr",
+              "score": 60.0,
+              "description": "🔁 Terzo tocco su EMA 10 a $161.19 — possibile rimbalzo",
+              "level": 161.19191515859058
+            },
+            {
+              "name": "Terzo Tocco EMA 21",
+              "type": "bearish",
+              "category": "sr",
+              "score": 52.5,
+              "description": "🔁 Terzo tocco su EMA 21 a $163.62 — possibile breakdown",
+              "level": 163.62352390708386
+            }
+          ]
+        }
+      },
+      "outcomes": {
+        "1": {
+          "pct_change": 0.73,
+          "current_price": 162.59,
+          "agents_outcome": {
+            "generale": false,
+            "murphy": false,
+            "elite": true,
+            "ai": null
+          }
+        },
+        "3": null,
+        "5": null
+      }
+    }
+  }
+}

@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarketBot — Documentazione Tecnica Completa</title>
+<style>
+  :root {
+    --bg: #0f1117; --panel: #1a1d2e; --accent: #00c896;
+    --gold: #ffc832; --blue: #50a0ff; --red: #ff4c6a;
+    --white: #f0f2f8; --muted: #8888aa; --border: #2a2d3e;
+    --text: #dde0ee; --head-bg: #141932;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    font-size: 13px; line-height: 1.6;
+  }
+
+  /* ── COPERTINA ── */
+  .cover {
+    background: linear-gradient(160deg, #0a0d1a 0%, #0f1117 50%, #141932 100%);
+    min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 60px 40px;
+    page-break-after: always;
+    border-bottom: 2px solid var(--accent);
+  }
+  .cover-badge {
+    background: var(--accent); color: #0a0d1a;
+    font-size: 11px; font-weight: 700; letter-spacing: 3px;
+    text-transform: uppercase; padding: 5px 18px;
+    border-radius: 20px; margin-bottom: 30px;
+  }
+  .cover h1 {
+    font-size: 56px; font-weight: 800; letter-spacing: -1px;
+    background: linear-gradient(135deg, var(--accent), var(--blue));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    margin-bottom: 12px;
+  }
+  .cover .subtitle { font-size: 20px; color: var(--white); margin-bottom: 8px; }
+  .cover .tagline { font-size: 14px; color: var(--muted); margin-bottom: 50px; }
+  .cover-divider { width: 200px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 0 auto 50px; }
+  .cover-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 16px; max-width: 640px; text-align: left;
+  }
+  .cover-card {
+    background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px;
+  }
+  .cover-card-icon { font-size: 22px; margin-bottom: 8px; }
+  .cover-card-title { font-weight: 700; color: var(--white); font-size: 13px; }
+  .cover-card-text { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .cover-footer { position: absolute; bottom: 30px; font-size: 11px; color: var(--muted); }
+
+  /* ── LAYOUT PAGINE ── */
+  .page {
+    max-width: 900px; margin: 0 auto; padding: 40px 50px;
+    page-break-before: always;
+  }
+  .page-header {
+    display: flex; align-items: center; justify-content: space-between;
+    border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 30px;
+  }
+  .page-logo { font-size: 11px; color: var(--accent); font-weight: 700; letter-spacing: 2px; }
+  .page-num { font-size: 11px; color: var(--muted); }
+
+  /* ── HEADINGS ── */
+  h1.sec { font-size: 22px; font-weight: 800; color: var(--accent);
+    border-left: 4px solid var(--accent); padding-left: 14px; margin: 32px 0 16px; }
+  h2.sub { font-size: 15px; font-weight: 700; color: var(--gold);
+    margin: 24px 0 10px; padding-bottom: 4px; border-bottom: 1px solid var(--border); }
+  h3.sub3 { font-size: 13px; font-weight: 700; color: var(--blue); margin: 16px 0 6px; }
+
+  p { margin-bottom: 10px; }
+
+  /* ── TABELLE ── */
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 12px; }
+  th {
+    background: var(--head-bg); color: var(--accent); font-weight: 700;
+    padding: 8px 10px; text-align: left; border: 1px solid var(--border);
+  }
+  td { padding: 7px 10px; border: 1px solid var(--border); }
+  tr:nth-child(even) td { background: rgba(255,255,255,0.025); }
+  tr:nth-child(odd)  td { background: transparent; }
+  td.hl { color: var(--gold); font-weight: 700; }
+  td.excl { color: var(--gold); font-weight: 700; background: rgba(255,200,50,0.07) !important; }
+
+  /* ── CODE BLOCK ── */
+  .code {
+    background: #0d0f1a; border: 1px solid var(--border); border-radius: 8px;
+    padding: 14px 16px; margin: 12px 0; font-family: 'Cascadia Code', 'Consolas', monospace;
+    font-size: 11.5px; color: var(--accent); overflow-x: auto;
+    white-space: pre;
+  }
+  .code .c { color: var(--muted); }
+  .code .k { color: var(--blue); }
+  .code .s { color: var(--gold); }
+
+  /* ── INFO BOX ── */
+  .box { border-radius: 8px; padding: 16px 20px; margin: 14px 0; }
+  .box-accent { background: rgba(0,200,150,0.06); border-left: 3px solid var(--accent); }
+  .box-gold   { background: rgba(255,200,50,0.06);  border-left: 3px solid var(--gold); }
+  .box-blue   { background: rgba(80,160,255,0.06);  border-left: 3px solid var(--blue); }
+  .box-red    { background: rgba(255,76,106,0.06);  border-left: 3px solid var(--red); }
+  .box-title  { font-weight: 700; margin-bottom: 8px; font-size: 12px; }
+  .box-accent .box-title { color: var(--accent); }
+  .box-gold   .box-title { color: var(--gold); }
+  .box-blue   .box-title { color: var(--blue); }
+  .box-red    .box-title { color: var(--red); }
+
+  /* ── BULLET LIST ── */
+  ul.blist { list-style: none; padding: 0; margin: 6px 0 12px 0; }
+  ul.blist li { padding: 3px 0 3px 20px; position: relative; }
+  ul.blist li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); }
+  ul.blist li.gold::before { color: var(--gold); }
+  ul.blist li.blue::before { color: var(--blue); }
+
+  /* ── AGENT CARDS ── */
+  .agent-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
+  .agent-card {
+    background: var(--panel); border-radius: 10px; padding: 16px;
+    border: 1px solid var(--border);
+  }
+  .agent-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .agent-icon { font-size: 24px; }
+  .agent-name { font-size: 14px; font-weight: 800; }
+  .agent-method { font-size: 10px; color: var(--muted); margin-top: 2px; }
+  .agent-card p { font-size: 11.5px; color: var(--text); margin-bottom: 6px; }
+  .agent-card ul { font-size: 11px; color: var(--muted); padding-left: 14px; }
+  .agent-card li { padding: 1px 0; }
+
+  /* ── PIPELINE STEPS ── */
+  .step { display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; }
+  .step-num {
+    min-width: 32px; height: 32px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 14px; flex-shrink: 0;
+  }
+  .step-num.crit { background: var(--red); color: white; }
+  .step-num.norm { background: var(--blue); color: white; }
+  .step-body h4 { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
+  .step-body p  { font-size: 11.5px; color: var(--muted); margin: 0; }
+  .step-badge {
+    display: inline-block; font-size: 9px; font-weight: 700; padding: 1px 7px;
+    border-radius: 10px; margin-left: 8px; vertical-align: middle;
+  }
+  .badge-crit { background: rgba(255,76,106,0.2); color: var(--red); border: 1px solid var(--red); }
+  .badge-norm { background: rgba(80,160,255,0.15); color: var(--blue); border: 1px solid var(--blue); }
+
+  /* ── FLOW CHART ── */
+  .flow {
+    display: flex; flex-direction: column; gap: 0;
+    margin: 16px 0;
+  }
+  .flow-item {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 8px; padding: 12px 16px; position: relative;
+  }
+  .flow-item + .flow-item::before {
+    content: "▼"; display: block; text-align: center;
+    color: var(--accent); font-size: 16px; padding: 4px 0;
+  }
+  .flow-item h4 { color: var(--accent); font-size: 12px; font-weight: 700; }
+  .flow-item p  { font-size: 11px; color: var(--muted); margin: 4px 0 0; }
+
+  /* ── FORMULA BOX ── */
+  .formula {
+    background: var(--head-bg); border: 1px solid var(--gold);
+    border-radius: 8px; padding: 14px 20px; margin: 12px 0; text-align: center;
+  }
+  .formula .f-main { font-size: 18px; font-weight: 700; color: var(--gold); letter-spacing: 1px; }
+  .formula .f-sub  { font-size: 11px; color: var(--muted); margin-top: 6px; }
+
+  /* ── INDICE ── */
+  .toc-item {
+    display: flex; align-items: baseline; padding: 6px 0;
+    border-bottom: 1px dotted var(--border);
+  }
+  .toc-num { min-width: 30px; font-weight: 700; color: var(--blue); }
+  .toc-title { flex: 1; font-weight: 600; }
+  .toc-desc { font-size: 11px; color: var(--muted); margin-left: 20px; min-width: 240px; }
+
+  /* ── STATUS BADGES ── */
+  .status-done { color: var(--accent); }
+  .status-future { color: var(--gold); }
+
+  /* ── PRINT ── */
+  @media print {
+    body { background: white; color: #1a1a2e; font-size: 11px; }
+    :root {
+      --bg: white; --panel: #f5f6fa; --accent: #006b4f;
+      --gold: #8b6914; --blue: #1a3a8f; --red: #8b1a2a;
+      --white: #1a1a2e; --muted: #666; --border: #ccc;
+      --text: #2a2a3e; --head-bg: #e8e9f0;
+    }
+    .cover { min-height: auto; padding: 40px; }
+    .cover h1 { -webkit-text-fill-color: var(--accent); color: var(--accent); }
+    .cover-card { border: 1px solid #ccc; }
+    .code { background: #f5f6fa; color: var(--blue); border: 1px solid #ccc; }
+    a { color: inherit; text-decoration: none; }
+    .page { padding: 20px 30px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════ COPERTINA -->
+<div class="cover">
+  <div class="cover-badge">Documentazione Tecnica</div>
+  <h1>MarketBot</h1>
+  <div class="subtitle">Sistema Autonomo di Analisi Finanziaria su Telegram</div>
+  <div class="tagline">4 Agenti AI · Pattern Detection · Auto-Apprendimento · Machine Learning</div>
+  <div class="cover-divider"></div>
+  <div class="cover-grid">
+    <div class="cover-card">
+      <div class="cover-card-icon">🌅</div>
+      <div class="cover-card-title">Pre-Market Heatmap</div>
+      <div class="cover-card-text">Analisi globale mercati ogni mattina con macro, F&G, PCR</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-card-icon">🏆</div>
+      <div class="cover-card-title">4 Agenti Specializzati</div>
+      <div class="cover-card-text">Elite, Predictive AI, Murphy, Screener — metodologie distinte</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-card-icon">📊</div>
+      <div class="cover-card-title">Pattern Analysis</div>
+      <div class="cover-card-text">15 detector esclusivi, 4 profili agente, chart a 4 pannelli</div>
+    </div>
+    <div class="cover-card">
+      <div class="cover-card-icon">🧠</div>
+      <div class="cover-card-title">Auto-Apprendimento</div>
+      <div class="cover-card-text">Win rate per pattern, boost dinamici, ciclo notturno</div>
+    </div>
+  </div>
+  <div class="cover-footer">Versione: Marzo 2026 &nbsp;|&nbsp; Python 3.13 &nbsp;|&nbsp; Telegram Bot API &nbsp;|&nbsp; Confidenziale</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ INDICE -->
+<div class="page">
+  <div class="page-header">
+    <div class="page-logo">MARKETBOT</div>
+    <div class="page-num">Indice</div>
+  </div>
+  <h1 class="sec">Indice dei Contenuti</h1>
+  <div class="toc-item"><div class="toc-num">1</div><div class="toc-title">Architettura Generale</div><div class="toc-desc">Struttura progetto, file, dipendenze</div></div>
+  <div class="toc-item"><div class="toc-num">2</div><div class="toc-title">Pipeline Mattutina — 8 Step</div><div class="toc-desc">Ciclo di analisi quotidiano</div></div>
+  <div class="toc-item"><div class="toc-num">3</div><div class="toc-title">I 4 Agenti Principali</div><div class="toc-desc">Elite, Predictive, Murphy, Screener</div></div>
+  <div class="toc-item"><div class="toc-num">4</div><div class="toc-title">Analisi Pattern Tecnici</div><div class="toc-desc">4 profili distinti, detector esclusivi, scoring</div></div>
+  <div class="toc-item"><div class="toc-num">5</div><div class="toc-title">Chart Professionale</div><div class="toc-desc">4 pannelli: candele, EMA, BB, RSI, MACD, Volume</div></div>
+  <div class="toc-item"><div class="toc-num">6</div><div class="toc-title">Daily Digest su Telegram</div><div class="toc-desc">Ranking combinato, dettaglio ticker, bottoni</div></div>
+  <div class="toc-item"><div class="toc-num">7</div><div class="toc-title">Bot Telegram — Interazione</div><div class="toc-desc">Comandi, callback, flusso utente</div></div>
+  <div class="toc-item"><div class="toc-num">8</div><div class="toc-title">Sistema di Auto-Apprendimento</div><div class="toc-desc">Pattern tracker, optimizer, loop notturno</div></div>
+  <div class="toc-item"><div class="toc-num">9</div><div class="toc-title">Architettura Machine Learning</div><div class="toc-desc">LightGBM, Bayesian, regime, meta-model</div></div>
+  <div class="toc-item"><div class="toc-num">10</div><div class="toc-title">File e Directory</div><div class="toc-desc">Mappa completa del progetto</div></div>
+  <div class="toc-item"><div class="toc-num">11</div><div class="toc-title">Avvio e Manutenzione</div><div class="toc-desc">Comandi, troubleshooting, monitoraggio</div></div>
+  <div class="toc-item"><div class="toc-num">12</div><div class="toc-title">Stato Attuale e Roadmap</div><div class="toc-desc">Completato e sviluppi futuri</div></div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 1. ARCHITETTURA -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">1 — Architettura Generale</div></div>
+  <h1 class="sec">1. Architettura Generale</h1>
+  <p>MarketBot è un sistema modulare di analisi finanziaria che gira come bot Telegram. È composto da agenti specializzati con metodologie di trading diverse, coordinati da un orchestratore che gestisce anche il ciclo di apprendimento notturno.</p>
+
+  <h2 class="sub">1.1 File Principali</h2>
+  <table>
+    <tr><th>File / Directory</th><th>Ruolo</th></tr>
+    <tr><td class="hl">bot.py</td><td>Entry point — avvia il bot Telegram in polling continuo (processo sempre attivo)</td></tr>
+    <tr><td class="hl">run_full_test.py</td><td>Pipeline completa 8 step per test manuale con output su Telegram</td></tr>
+    <tr><td>elite_agent.py</td><td>Agente Elite: Weinstein, Minervini, Wyckoff, O'Neil — Stage Analysis</td></tr>
+    <tr><td>predictive_agent.py</td><td>Agente Predictive: AI momentum, LightGBM, predizione 1-day</td></tr>
+    <tr><td>murphy_agent.py</td><td>Agente Murphy: analisi tecnica classica (H&S, triangoli, flag, S/R)</td></tr>
+    <tr><td>supervisor_agent.py</td><td>Supervisore: health check di tutti gli agenti, segnala file stale</td></tr>
+    <tr><td>learning_orchestrator.py</td><td>Coordinatore del ciclo di apprendimento notturno (ore 02:30)</td></tr>
+    <tr><td>src/bot_handler.py</td><td>Gestione comandi Telegram, callback InlineKeyboard, flusso utente</td></tr>
+    <tr><td>src/chart_pattern.py</td><td>Generazione chart professionale a 4 pannelli (PNG 130 DPI)</td></tr>
+    <tr><td>src/pattern_detector.py</td><td>Rilevamento pattern: 4 profili agente genuinamente distinti</td></tr>
+    <tr><td>src/pattern_tracker.py</td><td>Scan giornaliero top 50 ticker, tracking outcome 1/3/5 giorni</td></tr>
+    <tr><td>src/pattern_optimizer.py</td><td>Auto-ottimizzazione: calcola e applica boost da win rate storica</td></tr>
+    <tr><td>src/daily_digest.py</td><td>Digest unificato: ranking combinato, scheda dettaglio ticker</td></tr>
+    <tr><td>src/fetcher.py</td><td>Dati macro: Fear&Greed CNN, Put/Call Ratio, Copper/Gold Ratio, alert</td></tr>
+    <tr><td>src/heatmap.py</td><td>Heatmap grafica mercati globali (indici, commodity, crypto, forex)</td></tr>
+    <tr><td>src/screener.py</td><td>Momentum screener — top 10 ticker per forza corrente</td></tr>
+    <tr><td>src/sender.py</td><td>Invio messaggi e foto su Telegram con retry automatico</td></tr>
+    <tr><td>learning/</td><td>LightGBM, Bayesian updater, regime detector, feedback loop, DB SQLite</td></tr>
+    <tr><td>data/</td><td>JSON agenti, storico pattern, learning DB, log</td></tr>
+  </table>
+
+  <h2 class="sub">1.2 Dipendenze Principali</h2>
+  <table>
+    <tr><th>Libreria</th><th>Uso principale</th></tr>
+    <tr><td>python-telegram-bot ≥20</td><td>API Telegram, polling asincrono, InlineKeyboard</td></tr>
+    <tr><td>yfinance</td><td>Download dati OHLCV per qualsiasi ticker (azioni, ETF, crypto, forex)</td></tr>
+    <tr><td>pandas / numpy</td><td>Manipolazione dati finanziari, calcolo indicatori</td></tr>
+    <tr><td>matplotlib</td><td>Generazione chart con candele, indicatori, label pattern</td></tr>
+    <tr><td>lightgbm</td><td>Modello gradient boosting per probabilità di win predittivo</td></tr>
+    <tr><td>scikit-learn</td><td>Feature scaling, meta-model, walk-forward validation</td></tr>
+    <tr><td>pytz</td><td>Gestione timezone Europe/Rome per scheduling</td></tr>
+  </table>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 2. PIPELINE -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">2 — Pipeline Mattutina</div></div>
+  <h1 class="sec">2. Pipeline Mattutina — 8 Step</h1>
+  <p>Ogni mattina il bot esegue 8 job in sequenza. In produzione sono schedulati automaticamente; in test si eseguono con <code>run_full_test.py</code>. I job marcati CRITICO bloccano la pipeline se falliscono; gli altri continuano silenziosamente.</p>
+
+  <div class="step">
+    <div class="step-num crit">1</div>
+    <div class="step-body">
+      <h4>Pre-Market Heatmap <span class="step-badge badge-crit">CRITICO</span></h4>
+      <p>Scarica dati mercato globali via yfinance (indici, commodity, crypto, forex). Calcola variazioni %, costruisce la heatmap colorata. Invia su Telegram con: Fear&Greed CNN, Put/Call Ratio, Copper/Gold Ratio (indicatore risk-on/off), e alert automatici su movimenti anomali.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num norm">2</div>
+    <div class="step-body">
+      <h4>Screener Top 10 <span class="step-badge badge-norm">non-critico</span></h4>
+      <p>Scansiona l'universo azionario cercando i 10 ticker con miglior momentum (RSI 40-65, volume >1.5x media, trend positivo). Usa cache se il file è recente (&lt;3h) per evitare rate-limit yfinance. Salva in <code>data/screener_top10.json</code>.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num norm">3</div>
+    <div class="step-body">
+      <h4>Predictive Agent <span class="step-badge badge-norm">non-critico</span></h4>
+      <p>Genera predizioni AI a 1 giorno per i top 100 candidati. Usa feature engineering (RSI, MACD, volume ratio, gap, regime) + LightGBM addestrato su outcome reali accumulati nel tempo. Salva in <code>data/predictive_top100.json</code>.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num norm">4</div>
+    <div class="step-body">
+      <h4>Murphy Agent <span class="step-badge badge-norm">non-critico</span></h4>
+      <p>Analisi tecnica classica sull'universo ticker. Individua pattern strutturali (H&S, triangoli, flag), canali di trendline, livelli S/R, candele. Salva in <code>data/murphy_top20.json</code>.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num norm">5</div>
+    <div class="step-body">
+      <h4>Elite Agent <span class="step-badge badge-norm">non-critico</span></h4>
+      <p>Analisi Weinstein/Minervini/Wyckoff/O'Neil. Calcola Stage (1-4), Relative Strength vs SPY, VCP, Pocket Pivot, Holy Grail, OOPS, Sign of Strength, Spring. In test usa 50 ticker. Salva in <code>data/elite_premarket.json</code>.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num crit">6</div>
+    <div class="step-body">
+      <h4>Daily Digest <span class="step-badge badge-crit">CRITICO</span></h4>
+      <p>Aggrega tutti gli agenti in un ranking combinato pesato (Elite 38%, Predictive 28%, Murphy 24%, Screener 10%). Invia messaggio con bottoni inline. Poi, in background silenzioso, esegue il pattern scan sui top 50 ticker con tutti e 4 gli agenti di pattern analysis.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num norm">7</div>
+    <div class="step-body">
+      <h4>Supervisor Health Check <span class="step-badge badge-norm">non-critico</span></h4>
+      <p>Verifica lo stato di tutti gli agenti: controlla l'età dei file JSON, segnala quelli stale (non aggiornati da troppo tempo). Invia report su Telegram con semafori verde/rosso per ogni modulo.</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num norm">8</div>
+    <div class="step-body">
+      <h4>Learning Cycle <span class="step-badge badge-norm">non-critico</span></h4>
+      <p>Ciclo completo ML: verifica outcome predizioni, aggiornamento pesi Bayesiani, rilevamento drift, training meta-model e LightGBM. Include anche update_outcomes() e learn_from_history() per il pattern optimizer.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 3. AGENTI -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">3 — I 4 Agenti Principali</div></div>
+  <h1 class="sec">3. I 4 Agenti Principali</h1>
+
+  <div class="agent-grid">
+    <div class="agent-card" style="border-color: #ffc832;">
+      <div class="agent-card-head">
+        <div class="agent-icon">🏆</div>
+        <div><div class="agent-name" style="color:#ffc832">Elite Agent</div><div class="agent-method">Weinstein · Minervini · Wyckoff · O'Neil</div></div>
+      </div>
+      <p>Il più sofisticato. Valuta ogni ticker secondo 4 framework sovrapposti:</p>
+      <ul>
+        <li><strong>Weinstein Stage Analysis</strong>: S1=base/accumulo, S2=espansione ↑ (acquistabile), S3=top/distribuzione, S4=declino. Solo Stage 2 viene selezionato.</li>
+        <li><strong>Minervini SEPA</strong>: Relative Strength vs SPY, VCP (Volatility Contraction Pattern), Pocket Pivot, vicinanza ai massimi 52 settimane.</li>
+        <li><strong>Wyckoff</strong>: Spring (falso breakdown + recupero), Sign of Strength, Cause & Effect, accumulo istituzionale.</li>
+        <li><strong>O'Neil CAN SLIM</strong>: Triple Screen sulle EMA, Holy Grail, OOPS reversal setup.</li>
+        <li>Score 0-100 combinato pesato. Output: <code>data/elite_premarket.json</code> top 20.</li>
+      </ul>
+    </div>
+    <div class="agent-card" style="border-color: #50a0ff;">
+      <div class="agent-card-head">
+        <div class="agent-icon">🔮</div>
+        <div><div class="agent-name" style="color:#50a0ff">Predictive Agent</div><div class="agent-method">AI Momentum — Predizione 1-day</div></div>
+      </div>
+      <p>Machine learning per predire il movimento delle prossime 24 ore:</p>
+      <ul>
+        <li><strong>Feature engineering</strong>: RSI, MACD cross, volume ratio, gap open %, trend regime, Copper/Gold, Fear&Greed.</li>
+        <li><strong>LightGBM</strong>: addestrato su outcome reali accumulati quotidianamente.</li>
+        <li><strong>Meta-model</strong>: combina LightGBM + segnali rule-based → probabilità di win finale.</li>
+        <li><strong>RL Action</strong>: buy / hold / watch / sell basato sul regime.</li>
+        <li>Output: <code>data/predictive_top100.json</code> con score 1d e meta_win_prob.</li>
+      </ul>
+    </div>
+    <div class="agent-card" style="border-color: #ff4c6a;">
+      <div class="agent-card-head">
+        <div class="agent-icon">📐</div>
+        <div><div class="agent-name" style="color:#ff4c6a">Murphy Agent</div><div class="agent-method">Analisi Tecnica Classica</div></div>
+      </div>
+      <p>Basato su "Technical Analysis of the Financial Markets" di J. Murphy. Analisi puramente tecnica:</p>
+      <ul>
+        <li>Pattern strutturali: H&S, Double Top/Bottom, Triangoli (sim./asc./disc.), Flag, Pennant.</li>
+        <li>Livelli S/R orizzontali, trendline, canali paralleli ascendenti/discendenti.</li>
+        <li>Pattern candele: Hammer, Shooting Star, Engulfing, Inside Bar.</li>
+        <li>Indicatori: RSI, volume ratio, trend direzionale, confidenza del setup.</li>
+        <li>Output: <code>data/murphy_top20.json</code> con top 20 e rationale testuale.</li>
+      </ul>
+    </div>
+    <div class="agent-card" style="border-color: #00c896;">
+      <div class="agent-card-head">
+        <div class="agent-icon">📈</div>
+        <div><div class="agent-name" style="color:#00c896">Screener</div><div class="agent-method">Momentum Attuale</div></div>
+      </div>
+      <p>Il più semplice: identifica i ticker con il miglior momentum di breve periodo:</p>
+      <ul>
+        <li>RSI in zona 40-65 (non ipercomprato né ipervenduto).</li>
+        <li>Volume > 1.5× media a 20 giorni.</li>
+        <li>Trend positivo nelle ultime sessioni.</li>
+        <li>Score semplice per ranking, nessun ML.</li>
+        <li>Output: <code>data/screener_top10.json</code> con top 10.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 class="sub">3.1 Ranking Combinato (Daily Digest)</h2>
+  <table>
+    <tr><th>Agente</th><th>Peso</th><th>Logica del peso</th></tr>
+    <tr><td>🏆 Elite</td><td class="hl">38%</td><td>Qualità setup Stage 2, RS, VCP, breakout — segnali più affidabili a lungo termine</td></tr>
+    <tr><td>🔮 Predictive</td><td class="hl">28%</td><td>Probabilità movimento 1d da LightGBM — alta rilevanza per trading attivo</td></tr>
+    <tr><td>📐 Murphy</td><td class="hl">24%</td><td>Forza pattern tecnico classico — validazione con analisi chart tradizionale</td></tr>
+    <tr><td>📈 Screener</td><td class="hl">10%</td><td>Momentum puro attuale — segnale di conferma, non driver principale</td></tr>
+  </table>
+  <p style="color:var(--muted); font-size:11px;">Bonus confluenza: +5 punti per ogni agente aggiuntivo oltre il primo. Se disponibile, il combined_score viene blended con ML: 65% rule-based + 35% probabilità LightGBM.</p>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 4. PATTERN -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">4 — Analisi Pattern Tecnici</div></div>
+  <h1 class="sec">4. Analisi Pattern Tecnici</h1>
+  <p>Il modulo <code>src/pattern_detector.py</code> identifica pattern tecnici sui dati OHLCV. I 4 profili agente sono <strong>genuinamente distinti</strong>: usano detector diversi, score multiplier diversi, e logiche di filtraggio diverse. Lo stesso ticker analizzato con 4 agenti produce output differenti.</p>
+
+  <h2 class="sub">4.1 Detector — Panoramica Completa</h2>
+  <table>
+    <tr><th>Detector</th><th>Categoria</th><th>Usato da</th></tr>
+    <tr><td>detect_support_resistance</td><td>S/R</td><td>Tutti</td></tr>
+    <tr><td>detect_prev_day_levels</td><td>S/R</td><td>Generale, Murphy</td></tr>
+    <tr><td>detect_ema_levels</td><td>S/R</td><td>Generale, Elite, AI</td></tr>
+    <tr><td>detect_double_top_bottom</td><td>Strutturale</td><td>Generale, Murphy</td></tr>
+    <tr><td>detect_head_and_shoulders</td><td>Strutturale</td><td>Generale, Murphy</td></tr>
+    <tr><td>detect_triangles</td><td>Strutturale</td><td>Generale, Murphy</td></tr>
+    <tr><td>detect_flag</td><td>Strutturale</td><td>Generale, Murphy, Elite</td></tr>
+    <tr><td>detect_candle_patterns</td><td>Candela</td><td>Generale, Murphy, Elite</td></tr>
+    <tr><td>detect_three_pushes</td><td>Strutturale</td><td>Generale, AI</td></tr>
+    <tr><td>detect_fake_breakout</td><td>Strutturale</td><td>Generale, Elite, AI</td></tr>
+    <tr><td class="excl">detect_trendline_channel</td><td>Strutturale</td><td class="excl">★ SOLO MURPHY</td></tr>
+    <tr><td class="excl">detect_vcp</td><td>Strutturale</td><td class="excl">★ SOLO ELITE</td></tr>
+    <tr><td class="excl">detect_52w_breakout</td><td>Strutturale</td><td class="excl">★ SOLO ELITE</td></tr>
+    <tr><td class="excl">detect_rsi_divergence</td><td>Predittivo</td><td class="excl">★ SOLO AI</td></tr>
+    <tr><td class="excl">detect_volume_surge</td><td>Predittivo</td><td class="excl">★ SOLO AI (+ Generale)</td></tr>
+  </table>
+
+  <h2 class="sub">4.2 Profili Agente — Differenze Chiave</h2>
+  <table>
+    <tr><th>Agente</th><th>Score Boost Categoria</th><th>Filtro Direzionale</th><th>Recency</th></tr>
+    <tr><td>🔍 Generale</td><td>Nessuno — bilanciato</td><td>Entrambe le direzioni</td><td>Tutte le barre</td></tr>
+    <tr><td>📐 Murphy</td><td>Strutturale ×1.40, S/R ×1.25, Candela ×0.85</td><td>Entrambe le direzioni</td><td>Tutte le barre</td></tr>
+    <tr><td>🏆 Elite</td><td>Strutturale ×1.35, S/R ×0.90</td><td><strong>Bearish ×0.65</strong> (focus Stage 2 bullish)</td><td>Tutte le barre</td></tr>
+    <tr><td>🔮 AI</td><td>Prediction ×1.50, Strutturale ×1.15, S/R ×0.75</td><td>Entrambe le direzioni</td><td><strong>Score ×0.50 se marker &gt;28 barre fa</strong></td></tr>
+  </table>
+
+  <h2 class="sub">4.3 Formula Score con Tre Livelli di Boost</h2>
+  <p>Ogni pattern riceve lo score finale attraverso tre applicazioni successive:</p>
+  <div class="formula">
+    <div class="f-main">score_finale = base × boost_profilo × boost_appreso</div>
+    <div class="f-sub">Dove boost_appreso = 0.3 + win_rate × 1.4 &nbsp;|&nbsp; range: [0.40, 2.00] &nbsp;|&nbsp; richiede n≥10 campioni storici</div>
+  </div>
+  <table>
+    <tr><th>Win Rate storica</th><th>Boost appresi</th><th>Effetto</th></tr>
+    <tr><td>30%</td><td>0.72</td><td>Pattern penalizzato — compare raramente</td></tr>
+    <tr><td>50%</td><td>1.00</td><td>Neutro — nessuna modifica</td></tr>
+    <tr><td>60%</td><td>1.14</td><td>Leggermente premiato</td></tr>
+    <tr><td>70%</td><td>1.28</td><td>Premiato — emerge frequentemente</td></tr>
+    <tr><td>80%</td><td>1.42</td><td>Fortemente premiato</td></tr>
+  </table>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 5. CHART -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">5 — Chart Professionale</div></div>
+  <h1 class="sec">5. Chart Professionale</h1>
+  <p>Il modulo <code>src/chart_pattern.py</code> genera un'immagine PNG di alta qualità (14×12 pollici, 130 DPI) con 4 pannelli. Viene inviata su Telegram con una caption testuale che riassume i pattern rilevati.</p>
+
+  <h2 class="sub">5.1 Struttura dei 4 Pannelli</h2>
+  <table>
+    <tr><th>Pannello</th><th>Altezza</th><th>Contenuto</th></tr>
+    <tr><td class="hl">Principale</td><td>62%</td><td>Candele OHLCV (verde/rosso), EMA 8/21/55/200, Bollinger Bands (20 periodi, 2σ), sfondo verde/rosso per bias EMA60 vs EMA200, label pattern sulle candele (offset pixel fisso), linea prezzo corrente, freccia TREND, mini stats box (RSI, Vol ratio, BB width), legenda EMA, griglia sottile.</td></tr>
+    <tr><td class="hl">RSI</td><td>9%</td><td>RSI 14 periodi, linee 30/50/70, fill rosso se &gt;70 (overbought), fill verde se &lt;30 (oversold), label con valore corrente colorato.</td></tr>
+    <tr><td class="hl">MACD</td><td>9%</td><td>Istogramma colorato (verde se MACD &gt; Signal, rosso altrimenti), linea MACD (oro), linea Signal (arancio tratteggiato), label con stato cross (▲ Cross bullish / ▼ Cross bearish).</td></tr>
+    <tr><td class="hl">Volume</td><td>4%</td><td>Barre volume colorate come le candele, linea media 20 sessioni tratteggiata, barre &gt;1.5× media più opache per evidenziare spike istituzionali.</td></tr>
+  </table>
+
+  <h2 class="sub">5.2 Label Pattern sulle Candele</h2>
+  <p>Le label (es. "Hammer ▲", "Double Top ▼", "VCP ▲") vengono posizionate direttamente sulla candela corrispondente con <code>ax.annotate(textcoords='offset points')</code>:</p>
+  <ul class="blist">
+    <li><strong>14 pixel fissi</strong> sopra/sotto il punto di ancoraggio — indipendente dalla scala del prezzo.</li>
+    <li>Nessuna distorsione con ticker a prezzi molto alti (TSLA $400) o bassi (penny stock).</li>
+    <li><code>annotation_clip=True</code>: le label che escono dai bordi vengono tagliate automaticamente.</li>
+    <li>Nessun <code>bbox_inches='tight'</code> (causa distorsione dell'immagine).</li>
+    <li>Le label appaiono nella lingua italiana: "Finto Breakdown Rialzista", "Canale Ribassista", ecc.</li>
+  </ul>
+
+  <h2 class="sub">5.3 Timeframe Supportati</h2>
+  <table>
+    <tr><th>Timeframe</th><th>Intervallo yfinance</th><th>Periodo scaricato</th><th>Max candele</th></tr>
+    <tr><td>1m</td><td>1m</td><td>7 giorni</td><td>80</td></tr>
+    <tr><td>5m</td><td>5m</td><td>30 giorni</td><td>80</td></tr>
+    <tr><td>15m</td><td>15m</td><td>60 giorni</td><td>80</td></tr>
+    <tr><td>1h</td><td>1h</td><td>120 giorni</td><td>80</td></tr>
+    <tr><td>4h</td><td>1h aggregato</td><td>200 giorni</td><td>80</td></tr>
+    <tr><td>1d</td><td>1d</td><td>365 giorni (1 anno)</td><td>80</td></tr>
+    <tr><td>1w</td><td>1wk</td><td>1000 giorni (≈4 anni)</td><td>80</td></tr>
+  </table>
+
+  <h2 class="sub">5.4 Caption del Chart</h2>
+  <p>Ogni chart viene inviato con una caption HTML che include: ticker, timeframe, prezzo e variazione %, nome e descrizione dell'agente selezionato, pattern raggruppati per categoria (candele, strutturali, S/R) con icone direzionali, livelli S/R con distanza % dal prezzo, bias direzionale finale.</p>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 6. DAILY DIGEST -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">6 — Daily Digest</div></div>
+  <h1 class="sec">6. Daily Digest su Telegram</h1>
+  <p>Il messaggio principale inviato ogni mattina. Aggrega tutti gli agenti in un unico ranking con bottoni interattivi per approfondire ogni ticker.</p>
+
+  <h2 class="sub">6.1 Struttura del Messaggio Principale</h2>
+  <ul class="blist">
+    <li class="gold"><strong>Header</strong>: data/ora, regime di mercato (💀CRASH / 🐻BEAR / ↔SIDEWAYS / 🐂BULL / 🔥BULL HOT), macro bias (🟢Risk-ON / 🔴Risk-OFF).</li>
+    <li><strong>Sezione CONFLUENZA</strong>: ticker presenti in 2+ agenti — con badge di ogni agente, score multipli, gap %, flag setup (VCP/HG/SoS/ecc.). Questi sono i segnali più forti.</li>
+    <li>Sezioni per ogni agente (Elite, Predictive, Murphy, Screener): top 5 con metriche specifiche dell'agente.</li>
+    <li><strong>Tastiera inline</strong>: bottoni per tutti i ticker cliccabili (max 30, 5 per riga). I ticker in confluenza appaiono prima.</li>
+  </ul>
+
+  <h2 class="sub">6.2 Scheda Dettaglio Ticker (clic sul bottone)</h2>
+  <p>Quando l'utente clicca un ticker, riceve una scheda strutturata in sezioni:</p>
+  <table>
+    <tr><th>Sezione</th><th>Contenuto</th></tr>
+    <tr><td class="hl">SINTESI OPERATIVA</td><td>"SETUP FORTE / POSITIVO / OSSERVARE / DEBOLE" con R:R inline. Calcolata da: Stage, RS, VCP, confidenza, trend, RSI, RL action.</td></tr>
+    <tr><td>Score Bar</td><td>Barra visiva ████████░░ con combined_score e badge agenti, indicatore di confluenza.</td></tr>
+    <tr><td>🏆 Elite</td><td>Stage Weinstein con descrizione (S2 — Espansione ↑), RS vs SPY, vol ratio, setup attivi (VCP/Holy Grail/SoS/Spring/PP).</td></tr>
+    <tr><td>🔮 AI Predictive</td><td>Score 1d, confidenza Alta/Media/Bassa, trend, RSI, vol, target 1d, win-prob ML.</td></tr>
+    <tr><td>📐 Murphy</td><td>Score, pattern identificato, confidenza, trend direzionale.</td></tr>
+    <tr><td>📈 Screener</td><td>Score momentum, RSI, volume ratio.</td></tr>
+    <tr><td>🎯 Setup</td><td>Entry → Stop (con % rischio) su una riga, Target con R:R colorato (🟢≥2 / 🟡≥1 / 🔴&lt;1).</td></tr>
+    <tr><td>📢 Segnali</td><td>Top 3 segnali testuali dall'agente con più dati.</td></tr>
+    <tr><td>Azione</td><td>🛒Acquisto / ✋Mantieni / 👁Monitora / ⛔Evita — da RL action dell'agente AI.</td></tr>
+  </table>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 7. BOT TELEGRAM -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">7 — Bot Telegram</div></div>
+  <h1 class="sec">7. Bot Telegram — Comandi e Interazione</h1>
+
+  <h2 class="sub">7.1 Comandi Disponibili</h2>
+  <table>
+    <tr><th>Comando</th><th>Funzione</th></tr>
+    <tr><td class="hl">/start</td><td>Messaggio di benvenuto con lista delle funzionalità del bot.</td></tr>
+    <tr><td class="hl">/help</td><td>Guida completa: comandi, esempi ticker per mercato, descrizione dei 4 agenti.</td></tr>
+    <tr><td class="hl">/accuracy</td><td>Report win rate storico per ogni agente a 1/3/5 giorni. Aggiorna gli outcome prima di mostrare.</td></tr>
+    <tr><td class="hl">/optimizer</td><td>Mostra i pattern più e meno affidabili con il loro boost corrente (win rate storica).</td></tr>
+    <tr><td class="hl">TICKER (testo libero)</td><td>Es. "AAPL", "ENI.MI", "BTC-USD" → scheda dettaglio + bottoni timeframe.</td></tr>
+  </table>
+
+  <h2 class="sub">7.2 Flusso Interazione Completo (4 Step)</h2>
+  <div class="flow">
+    <div class="flow-item">
+      <h4>Step 1 — Utente invia "AAPL"</h4>
+      <p><code>handle_ticker()</code> cerca in daily_digest.json + tutti i file agenti. Arricchisce il profilo con i dati di ogni agente disponibile. Invia la scheda dettaglio completa + 7 bottoni timeframe (1m, 5m, 15m, 1h, 4h, 1d, 1w).</p>
+    </div>
+    <div class="flow-item">
+      <h4>Step 2 — Utente clicca "1d" (timeframe)</h4>
+      <p>Callback <code>tf|AAPL|1d</code>. Il bot mostra un messaggio con la descrizione delle 4 metodologie disponibili e 4 bottoni: 🔍 Generale / 📐 Murphy / 🏆 Elite / 🔮 AI.</p>
+    </div>
+    <div class="flow-item">
+      <h4>Step 3 — Utente clicca "🏆 Elite"</h4>
+      <p>Callback <code>chart|AAPL|1d|elite</code>. Il bot scarica i dati OHLCV, esegue <code>generate_pattern_chart()</code> in thread executor (non blocca il polling), poi invia la foto con caption.</p>
+    </div>
+    <div class="flow-item">
+      <h4>Step 4 — Chart + Caption ricevuti</h4>
+      <p>L'utente riceve il chart a 4 pannelli con label pattern sulle candele, e la caption con: agente scelto, bias direzionale, lista pattern per categoria, livelli S/R con distanza % dal prezzo.</p>
+    </div>
+  </div>
+
+  <h2 class="sub">7.3 Architettura del Polling</h2>
+  <p>Il bot gira come processo Python SEPARATO da tutti gli altri job. È fondamentale che sia sempre attivo per gestire i callback dei bottoni in qualsiasi momento (anche ore dopo che il digest è stato inviato).</p>
+  <div class="code"><span class="c"># Avvio bot (sempre in esecuzione — processo separato):</span>
+<span class="k">python</span> bot.py
+
+<span class="c"># Pipeline di test (NON avvia il bot):</span>
+<span class="k">python</span> run_full_test.py
+
+<span class="c"># Il bot usa Application.run_polling(drop_pending_updates=True)</span>
+<span class="c"># Errori transitori Telegram (Conflict, NetworkError) vengono ignorati silenziosamente</span>
+<span class="c"># Se il bot si ferma: i messaggi arrivano ma i bottoni non rispondono → riavviare bot.py</span></div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 8. AUTO-APPRENDIMENTO -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">8 — Auto-Apprendimento</div></div>
+  <h1 class="sec">8. Sistema di Auto-Apprendimento</h1>
+  <p>MarketBot impara autonomamente quali pattern (per ogni agente) predicono correttamente i movimenti di prezzo, e ne amplifica lo score nelle analisi future. Nessun intervento manuale necessario.</p>
+
+  <h2 class="sub">8.1 Ciclo di Vita Completo</h2>
+  <div class="box box-accent">
+    <div class="box-title">Loop di Apprendimento Automatico</div>
+    <table>
+      <tr><th>Momento</th><th>Azione</th><th>File prodotto</th></tr>
+      <tr><td>Mattina (dopo digest)</td><td>Pattern scan top 50 ticker con 4 agenti. Salva bias e pattern per ogni agente.</td><td><code>data/pattern_history/YYYY-MM-DD.json</code></td></tr>
+      <tr><td>Notte (02:30)</td><td>Confronta prezzo corrente con entry price. Calcola % change. Marca win/loss per ogni agente in base al bias.</td><td>Stesso file, campo <code>outcomes</code> compilato</td></tr>
+      <tr><td>Notte (02:30, dopo)</td><td>Legge tutti i file storici. Aggrega win/loss per (pattern_name, agente). Calcola boost. Applica blend 1d/3d/5d.</td><td><code>data/pattern_history/learned_weights.json</code></td></tr>
+      <tr><td>Mattina successiva</td><td>apply_learned_boosts() carica i pesi e li applica a ogni pattern rilevato. Pattern ad alta win rate emergono naturalmente.</td><td>Cache in memoria (ricaricata se file cambia)</td></tr>
+    </table>
+  </div>
+
+  <h2 class="sub">8.2 Struttura Dati</h2>
+  <div class="code"><span class="c">// data/pattern_history/2026-03-22.json</span>
+{
+  <span class="s">"date"</span>: <span class="s">"2026-03-22"</span>,
+  <span class="s">"tickers"</span>: {
+    <span class="s">"AAPL"</span>: {
+      <span class="s">"price_entry"</span>: 247.99,  <span class="c">// prezzo al momento del scan</span>
+      <span class="s">"agents"</span>: {
+        <span class="s">"murphy"</span>: {
+          <span class="s">"bias"</span>: {<span class="s">"direction"</span>: <span class="s">"bearish"</span>, <span class="s">"bull_count"</span>: 1, <span class="s">"bear_count"</span>: 3},
+          <span class="s">"patterns"</span>: [{<span class="s">"name"</span>: <span class="s">"Double Top"</span>, <span class="s">"type"</span>: <span class="s">"bearish"</span>, <span class="s">"score"</span>: 100}]
+        },
+        <span class="s">"elite"</span>: {<span class="s">"bias"</span>: {<span class="s">"direction"</span>: <span class="s">"bullish"</span>}, <span class="s">"patterns"</span>: [...]}
+      },
+      <span class="s">"outcomes"</span>: {<span class="s">"1"</span>: null, <span class="s">"3"</span>: null, <span class="s">"5"</span>: null}  <span class="c">// null = non ancora verificato</span>
+    }
+  }
+}
+
+<span class="c">// learned_weights.json (dopo accumulo storico)</span>
+{
+  <span class="s">"pattern_weights"</span>: {
+    <span class="s">"Double Top|murphy"</span>: {<span class="s">"win_rate"</span>: 0.73, <span class="s">"boost"</span>: 1.32, <span class="s">"total"</span>: 45},
+    <span class="s">"Hammer|generale"</span>: {<span class="s">"win_rate"</span>: 0.41, <span class="s">"boost"</span>: 0.87, <span class="s">"total"</span>: 29}
+  }
+}</div>
+
+  <h2 class="sub">8.3 Parametri Chiave</h2>
+  <table>
+    <tr><th>Parametro</th><th>Valore</th><th>Perché</th></tr>
+    <tr><td>MIN_SAMPLES</td><td>10</td><td>Campioni minimi prima di applicare il boost — evita over-fitting su pochi dati</td></tr>
+    <tr><td>OUTCOME_DAYS</td><td>1, 3, 5</td><td>Tre orizzonti temporali per misurare l'affidabilità del segnale</td></tr>
+    <tr><td>Blend 1d/3d/5d</td><td>55% / 30% / 15%</td><td>1d è il più actionable → peso maggiore</td></tr>
+    <tr><td>Boost minimo</td><td>0.40</td><td>Anche i pattern peggiori mantengono un minimo di presenza</td></tr>
+    <tr><td>Boost massimo</td><td>2.00</td><td>Cap per evitare dominanza assoluta di un singolo pattern</td></tr>
+    <tr><td>Scan top_n</td><td>50 ticker</td><td>Top 50 dal ranking combinato giornaliero</td></tr>
+    <tr><td>BATCH_SIZE</td><td>10 ticker</td><td>Batch anti-rate-limit yfinance</td></tr>
+    <tr><td>BATCH_PAUSE</td><td>2 secondi</td><td>Pausa tra batch per rispettare i limiti API</td></tr>
+  </table>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 9. ML -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">9 — Machine Learning</div></div>
+  <h1 class="sec">9. Architettura Machine Learning</h1>
+  <p>La directory <code>learning/</code> contiene il layer ML avanzato distinto dal pattern optimizer. Si concentra sulla predizione del prezzo e sull'ottimizzazione dei pesi degli agenti.</p>
+
+  <h2 class="sub">9.1 Componenti ML</h2>
+  <table>
+    <tr><th>Modulo</th><th>Funzione</th></tr>
+    <tr><td>ml_classifier.py</td><td>Meta-classificatore: combina segnali rule-based + LightGBM → probabilità di win finale (<code>meta_win_prob</code>). Addestrato ogni notte.</td></tr>
+    <tr><td>feature_extractor.py</td><td>Feature engineering: indicatori tecnici, dati macro, regime, micro-score, buying exhaustion, close position vs EMA21.</td></tr>
+    <tr><td>feedback_loop.py</td><td>Confronta predizioni precedenti con prezzi reali. Calcola <code>direction_correct</code> e <code>alpha</code> (extra-rendimento vs SPY). Scrive nel DB.</td></tr>
+    <tr><td>bayesian_updater.py</td><td>Aggiorna i pesi dei componenti rule-based (VCP, RS, volume, ecc.) ogni volta che un outcome viene registrato. Convergenza naturale nel tempo.</td></tr>
+    <tr><td>regime_detector.py</td><td>Identifica il regime corrente: crash/bear/sideways/bull/bull_hot. Usato per adattare i pesi del combined_score al contesto macro.</td></tr>
+    <tr><td>lgb_trainer.py</td><td>Training LightGBM sui feature vector e sugli outcome reali. Include walk-forward validation e drift detection automatica.</td></tr>
+    <tr><td>db.py</td><td>Persiste predizioni, outcome, pesi Bayesiani, risultati walk-forward. File: <code>data/learning.db</code> (SQLite).</td></tr>
+  </table>
+
+  <h2 class="sub">9.2 Ciclo Notturno (ore 02:30) — Sequenza Completa</h2>
+  <ol style="padding-left:20px; line-height:2;">
+    <li>Detect current regime (SPY trend, VIX, breadth indicators).</li>
+    <li>Verify prediction outcomes: confronta predizioni con prezzi reali.</li>
+    <li>Technical postmortem: analisi dettagliata degli errori.</li>
+    <li>Bayesian weight update: aggiorna pesi componenti rule-based.</li>
+    <li>Drift detection: verifica se la distribuzione dei feature è cambiata.</li>
+    <li>Meta-model training: riaddestra il classificatore se ha abbastanza dati nuovi.</li>
+    <li>LightGBM training: riaddestra il modello principale.</li>
+    <li>Walk-forward validation: valida stabilità su finestre temporali.</li>
+    <li><strong>Pattern optimizer</strong>: update_outcomes() + learn_from_history() — aggiorna i boost appresi.</li>
+  </ol>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 10. FILE E DIR -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">10 — File e Directory</div></div>
+  <h1 class="sec">10. Struttura File e Directory</h1>
+
+  <div class="code">marketbot/
+  bot.py                           <span class="c"># Entry point bot polling continuo</span>
+  run_full_test.py                 <span class="c"># Pipeline test 8 step</span>
+  elite_agent.py                   <span class="c"># Agente Elite (Weinstein/Minervini)</span>
+  predictive_agent.py              <span class="c"># Agente Predictive (LightGBM)</span>
+  murphy_agent.py                  <span class="c"># Agente Murphy (analisi tecnica classica)</span>
+  supervisor_agent.py              <span class="c"># Supervisore health check</span>
+  learning_orchestrator.py         <span class="c"># Coordinatore ciclo notturno</span>
+
+  src/
+    bot_handler.py                 <span class="c"># Comandi Telegram + callback InlineKeyboard</span>
+    chart_pattern.py               <span class="c"># Chart 4 pannelli (candele+EMA+BB+RSI+MACD+Vol)</span>
+    pattern_detector.py            <span class="c"># 4 profili agente + boost appresi</span>
+    pattern_tracker.py             <span class="c"># Scan 50 ticker + tracking outcome</span>
+    pattern_optimizer.py           <span class="c"># Auto-ottimizzazione win rate → boost</span>
+    daily_digest.py                <span class="c"># Ranking combinato + scheda dettaglio ticker</span>
+    screener.py                    <span class="c"># Momentum screener top 10</span>
+    fetcher.py                     <span class="c"># Fear&amp;Greed, PCR, CG, macro, alert</span>
+    heatmap.py                     <span class="c"># Heatmap grafica mercati globali</span>
+    messages.py                    <span class="c"># Costruzione messaggi pre-market</span>
+    sender.py                      <span class="c"># Invio Telegram (testo + foto)</span>
+    config.py                      <span class="c"># Token, chat_id, timezone</span>
+    unified_top25.py               <span class="c"># Top 25 ticker unificati</span>
+    regime_features.py             <span class="c"># Feature regime di mercato</span>
+
+  learning/
+    db.py                          <span class="c"># SQLite init e query</span>
+    ml_classifier.py               <span class="c"># Meta-classificatore</span>
+    feature_extractor.py           <span class="c"># Feature engineering per LightGBM</span>
+    feedback_loop.py               <span class="c"># Verifica outcome predizioni</span>
+    bayesian_updater.py            <span class="c"># Aggiornamento Bayesiano pesi</span>
+    regime_detector.py             <span class="c"># Rilevamento regime mercato</span>
+    lgb_trainer.py                 <span class="c"># Training LightGBM + walk-forward</span>
+
+  data/
+    elite_premarket.json           <span class="c"># Output Elite Agent</span>
+    predictive_top100.json         <span class="c"># Output Predictive Agent</span>
+    murphy_top20.json              <span class="c"># Output Murphy Agent</span>
+    screener_top10.json            <span class="c"># Output Screener</span>
+    daily_digest.json              <span class="c"># Ranking combinato del giorno</span>
+    learning.db                    <span class="c"># SQLite: predizioni, outcome, pesi</span>
+    test_run.log                   <span class="c"># Log ultima esecuzione pipeline test</span>
+    bot.log                        <span class="c"># Log bot polling</span>
+    pattern_history/
+      2026-03-22.json              <span class="c"># Snapshot giornaliero pattern (1 file/giorno)</span>
+      accuracy.json                <span class="c"># Win rate aggregato per agente</span>
+      learned_weights.json         <span class="c"># Boost appresi per pattern</span></div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 11. AVVIO -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">11 — Avvio e Manutenzione</div></div>
+  <h1 class="sec">11. Avvio e Manutenzione</h1>
+
+  <h2 class="sub">11.1 Avvio in Produzione</h2>
+  <div class="code"><span class="c"># Attiva il virtual environment</span>
+cd C:\Users\Empirio\marketbot
+
+<span class="c"># Avvia il bot (rimane in esecuzione indefinitamente)</span>
+venv\Scripts\python bot.py
+
+<span class="c"># In alternativa, come processo in background:</span>
+start /B venv\Scripts\python bot.py &gt;&gt; data\bot.log 2&gt;&amp;1</div>
+
+  <h2 class="sub">11.2 Esecuzione Pipeline di Test</h2>
+  <div class="code"><span class="c"># Esegue tutti e 8 gli step in sequenza, invia risultati su Telegram</span>
+venv\Scripts\python run_full_test.py
+
+<span class="c"># Output atteso: 3-8 minuti (dipende da yfinance)</span>
+<span class="c"># Log salvato in: data/test_run.log</span>
+<span class="c"># NOTA: avviare bot.py separatamente per gestire i bottoni durante il test</span></div>
+
+  <h2 class="sub">11.3 Comandi Telegram di Diagnostica</h2>
+  <table>
+    <tr><th>Comando</th><th>Quando usarlo</th><th>Cosa mostra</th></tr>
+    <tr><td>/accuracy</td><td>Dopo 1-2 settimane di operatività</td><td>Win rate per agente a 1/3/5 giorni con W/L counts</td></tr>
+    <tr><td>/optimizer</td><td>Dopo 2-3 settimane (n≥10 campioni)</td><td>Top 5 pattern più affidabili e bottom 5 meno affidabili</td></tr>
+    <tr><td>AAPL (ticker)</td><td>Qualsiasi momento</td><td>Test completo del flusso: scheda → timeframe → agente → chart</td></tr>
+  </table>
+
+  <h2 class="sub">11.4 Troubleshooting</h2>
+  <table>
+    <tr><th>Problema</th><th>Causa</th><th>Soluzione</th></tr>
+    <tr><td>Bottoni non rispondono</td><td>bot.py si è fermato</td><td>Riavviare: <code>python bot.py</code></td></tr>
+    <tr><td>Murphy/Predictive 0 picks</td><td>Rate-limit yfinance</td><td>Normale — si risolve il giorno successivo automaticamente</td></tr>
+    <tr><td>Screener lento (&gt;15 min)</td><td>Download universo completo</td><td>Il sistema usa cache automatica se file &lt;3h</td></tr>
+    <tr><td>/accuracy mostra "no data"</td><td>Storico insufficiente</td><td>Attende almeno 10 campioni (circa 10 giorni di operatività)</td></tr>
+    <tr><td>pattern_history/ vuoto</td><td>Digest non ancora eseguito</td><td>Eseguire <code>run_full_test.py</code></td></tr>
+    <tr><td>chart labels fuori posto</td><td>bbox_inches='tight' aggiunto per errore</td><td>Rimuovere, usare solo dimensioni fisse + annotation_clip=True</td></tr>
+  </table>
+
+  <h2 class="sub">11.5 Manutenzione Periodica</h2>
+  <table>
+    <tr><th>Frequenza</th><th>Azione</th></tr>
+    <tr><td>Giornaliera</td><td>Nessuna azione manuale — tutto è automatico.</td></tr>
+    <tr><td>Settimanale</td><td>Controllare <code>data/bot.log</code> per errori ricorrenti.</td></tr>
+    <tr><td>Mensile</td><td>Verificare dimensione <code>data/pattern_history/</code> (cresce ~50KB/giorno = ~1.5MB/mese).</td></tr>
+    <tr><td>Trimestrale</td><td>Rivedere /accuracy. Se un agente ha win rate costantemente &lt;40%, rivedere i suoi parametri.</td></tr>
+    <tr><td>Dopo crash/riavvio PC</td><td>Riavviare bot.py. I file JSON non vengono mai persi al riavvio.</td></tr>
+  </table>
+</div>
+
+<!-- ══════════════════════════════════════════════════════ 12. ROADMAP -->
+<div class="page">
+  <div class="page-header"><div class="page-logo">MARKETBOT</div><div class="page-num">12 — Stato e Roadmap</div></div>
+  <h1 class="sec">12. Stato Attuale e Roadmap</h1>
+
+  <h2 class="sub">12.1 ✅ Funzionalità Completate</h2>
+  <ul class="blist">
+    <li class="gold">Pipeline mattutina 8 step completamente funzionante e testata.</li>
+    <li class="gold">4 agenti principali con output genuinamente distinti.</li>
+    <li class="gold">4 profili di pattern detection con detector esclusivi per agente.</li>
+    <li class="gold">Chart professionale a 4 pannelli (candele, EMA, BB, RSI, MACD, Volume).</li>
+    <li class="gold">Label pattern sulle candele con pixel offset fisso (nessuna distorsione).</li>
+    <li class="gold">Daily Digest con ranking combinato, confluenza, bottoni inline.</li>
+    <li class="gold">Scheda dettaglio ticker con SINTESI operativa e R:R calcolato.</li>
+    <li class="gold">Flusso interattivo: ticker → timeframe → agente → chart con caption.</li>
+    <li class="gold">Sistema auto-apprendimento: scan top 50 ticker, tracking outcome 1/3/5gg.</li>
+    <li class="gold">Pattern optimizer: boost dinamici da win rate storica, aggiornati ogni notte.</li>
+    <li class="gold">Comandi /accuracy e /optimizer per monitoring e analisi.</li>
+    <li class="gold">Layer ML completo: LightGBM, Bayesian updater, regime detector, meta-model.</li>
+    <li class="gold">Supervisor health check con report su Telegram.</li>
+    <li class="gold">Salvataggio atomico JSON (write+rename, sicurezza in caso di crash).</li>
+    <li class="gold">Bot.py come processo separato — bottoni sempre attivi.</li>
+    <li class="gold">Integrazione completa nel ciclo di apprendimento notturno (02:30).</li>
+  </ul>
+
+  <h2 class="sub">12.2 🚀 Sviluppi Futuri Prioritari</h2>
+  <table>
+    <tr><th>Priorità</th><th>Feature</th><th>Descrizione</th></tr>
+    <tr><td class="hl">ALTA</td><td>Boost per-regime</td><td>Il sistema impara che "Murphy Double Top funziona meglio in mercati bear" — boost specifici per regime (bull/bear/sideways).</td></tr>
+    <tr><td class="hl">ALTA</td><td>Alert automatici</td><td>Notifica push su Telegram quando un pattern ad alta win rate viene rilevato su ticker in confluenza.</td></tr>
+    <tr><td>MEDIA</td><td>Multi-timeframe consensus</td><td>Analizza lo stesso ticker su più timeframe e mostra il consensus direzionale (es. 1d bullish + 1h bullish = segnale forte).</td></tr>
+    <tr><td>MEDIA</td><td>Dashboard web</td><td>Pagina HTML con grafici delle accuracy nel tempo per agente, equity curve, distribuzione outcome.</td></tr>
+    <tr><td>MEDIA</td><td>Backtest formale</td><td>Eseguire la pipeline completa su dati storici per validare il sistema prima di scalare.</td></tr>
+    <tr><td>BASSA</td><td>Gestione portafoglio</td><td>Tracciare le operazioni effettivamente eseguite e calcolare P&L reale vs predizioni del bot.</td></tr>
+    <tr><td>BASSA</td><td>Universo esteso</td><td>Espandere oltre USA: includere FTSE MIB, DAX, CAC40, Nikkei come universo sistematico.</td></tr>
+  </table>
+
+  <h2 class="sub">12.3 Note Tecniche Importanti</h2>
+  <div class="box box-gold">
+    <div class="box-title">⚠️ Dipendenze da Monitorare</div>
+    <ul class="blist">
+      <li><strong>yfinance</strong>: aggiornamenti API frequenti. In caso di errori di download, verificare la versione installata.</li>
+      <li><strong>python-telegram-bot ≥20</strong>: architettura asincrona (asyncio). Non retrocedere a versioni pre-20.</li>
+      <li><strong>LightGBM</strong>: il modello degrada se il regime di mercato cambia drasticamente. Il drift detector segnala automaticamente quando serve ritraining.</li>
+    </ul>
+  </div>
+
+  <div class="box box-accent" style="margin-top:20px;">
+    <div class="box-title">📅 Tempistiche di Maturazione del Sistema</div>
+    <table>
+      <tr><th>Giorni dall'avvio</th><th>Cosa aspettarsi</th></tr>
+      <tr><td>1-5 giorni</td><td>Sistema operativo ma /accuracy mostra "no data" — storico insufficiente.</td></tr>
+      <tr><td>10-15 giorni</td><td>Primi boost appresi attivi (n≥10 campioni per i pattern più frequenti).</td></tr>
+      <tr><td>30 giorni</td><td>La maggior parte dei pattern ha dati sufficienti. /optimizer mostra differenze significative.</td></tr>
+      <tr><td>60+ giorni</td><td>Sistema maturo: boost stabilizzati, win rate affidabili, segnali di qualità superiore.</td></tr>
+    </table>
+  </div>
+
+  <div style="margin-top: 40px; padding: 20px; border: 1px solid var(--border); border-radius: 8px; text-align:center; color: var(--muted); font-size: 11px;">
+    <strong style="color: var(--accent);">MarketBot</strong> — Documentazione generata il <strong>Marzo 2026</strong><br>
+    Python 3.13 · Telegram Bot API · yfinance · LightGBM · matplotlib<br>
+    <em>Questo documento descrive il sistema al momento della sua compilazione. Le funzionalità possono evolvere.</em>
+  </div>
+</div>
+
+</body>
+</html>

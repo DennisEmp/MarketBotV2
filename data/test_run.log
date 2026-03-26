@@ -1,0 +1,211 @@
+2026-03-25 17:04:45,471 [INFO] [ml_classifier] LightGBM non disponibile — installa con: pip install lightgbm
+2026-03-25 17:04:45,472 [INFO] [ml_classifier] scikit-learn non disponibile — installa con: pip install scikit-learn
+2026-03-25 17:04:45,475 [INFO] Bot polling avviato per gestire i bottoni inline
+2026-03-25 17:04:46,088 [INFO] [bot_handler] 🤖 Bot polling avviato
+2026-03-25 17:04:46,200 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getMe "HTTP/1.1 200 OK"
+2026-03-25 17:04:46,231 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/deleteWebhook "HTTP/1.1 200 OK"
+2026-03-25 17:04:46,233 [INFO] Scheduler started
+2026-03-25 17:04:46,233 [INFO] Application started
+2026-03-25 17:04:47,482 [INFO] MarketBot FULL TEST avviato
+2026-03-25 17:04:47,999 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getMe "HTTP/1.1 200 OK"
+2026-03-25 17:04:48,054 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendMessage "HTTP/1.1 200 OK"
+2026-03-25 17:04:48,055 [INFO] 
+==================================================
+▶  1/8 Pre-Market Heatmap
+==================================================
+2026-03-25 17:04:52,291 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getMe "HTTP/1.1 200 OK"
+2026-03-25 17:04:52,566 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendPhoto "HTTP/1.1 200 OK"
+2026-03-25 17:04:52,630 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendMessage "HTTP/1.1 200 OK"
+2026-03-25 17:04:52,632 [INFO] ✅  1/8 Pre-Market Heatmap — OK
+2026-03-25 17:04:52,632 [INFO] 
+==================================================
+▶  2/8 Screener
+==================================================
+2026-03-25 17:04:53,879 [INFO] [universe] 📋 Universo giornaliero: 1924 ticker (da cache)
+2026-03-25 17:04:56,319 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:05:06,351 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:05:16,380 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:05:26,414 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:05:36,447 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:05:46,488 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:05:56,518 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:06:06,551 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:06:12,258 [INFO] Screener: 10 picks salvati
+2026-03-25 17:06:12,258 [INFO] ✅  2/8 Screener — OK
+2026-03-25 17:06:13,270 [INFO] 
+==================================================
+▶  3/8 Predictive Agent
+==================================================
+2026-03-25 17:06:13,278 [WARNING] [learning] Errore caricamento state: 'charmap' codec can't decode byte 0x9d in position 801: character maps to <undefined> — uso default
+2026-03-25 17:06:13,278 [INFO] 🔮 AGENTE 2 — Predizione Bullish Day-Trading avviata
+2026-03-25 17:06:13,278 [INFO] 🧠 [1/4] Backtest predizioni passate...
+2026-03-25 17:06:13,279 [INFO] [backtest] Solo 0 predizioni eligible, skip aggiornamento pesi.
+2026-03-25 17:06:13,279 [INFO]     Nessun aggiornamento pesi (dati insufficienti)
+2026-03-25 17:06:13,280 [INFO] [agent2] LearningOrchestrator loaded.
+2026-03-25 17:06:13,284 [INFO]     Bayesian weights applicati (regime=bear): {'ta': 0.25, 'pattern': 0.25, 'momentum': 0.25, 'volume': 0.25}
+2026-03-25 17:06:13,287 [INFO] 📡 [2/4] Macro: bias=risk-off | risk=8 | boosted_sectors=['defense', 'energy', 'tech', 'gold', 'finance']
+2026-03-25 17:06:13,287 [INFO]     ⚠️ Risk-off elevato — soglia alzata a 57
+2026-03-25 17:06:13,288 [INFO] 📋 [3/4] Costruzione universo ticker...
+2026-03-25 17:06:13,294 [INFO] [universe] 📋 Universo giornaliero: 1924 ticker (da cache)
+2026-03-25 17:06:13,294 [INFO]     Analisi su 500 ticker (max 500)
+2026-03-25 17:06:13,295 [INFO] 🔬 [4/4] Download batch + analisi tecnica + pattern in corso...
+2026-03-25 17:06:14,429 [INFO]     Download: 50/500 — caricati: 50
+2026-03-25 17:06:15,848 [INFO]     Download: 100/500 — caricati: 100
+2026-03-25 17:06:16,602 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:06:17,481 [INFO]     Download: 150/500 — caricati: 150
+2026-03-25 17:06:18,897 [INFO]     Download: 200/500 — caricati: 200
+2026-03-25 17:06:20,325 [INFO]     Download: 250/500 — caricati: 250
+2026-03-25 17:06:22,331 [INFO]     Download: 300/500 — caricati: 300
+2026-03-25 17:06:23,900 [INFO]     Download: 350/500 — caricati: 350
+2026-03-25 17:06:25,782 [INFO]     Download: 400/500 — caricati: 400
+2026-03-25 17:06:26,630 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:06:27,395 [INFO]     Download: 450/500 — caricati: 450
+2026-03-25 17:06:28,910 [INFO]     Download: 500/500 — caricati: 500
+2026-03-25 17:06:36,709 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:06:37,424 [INFO]     Analisi: 50/500 — candidati: 0
+2026-03-25 17:06:37,430 [INFO]     Analisi: 100/500 — candidati: 0
+2026-03-25 17:06:37,509 [INFO]     Analisi: 150/500 — candidati: 0
+2026-03-25 17:06:37,520 [INFO]     Analisi: 200/500 — candidati: 1
+2026-03-25 17:06:37,546 [INFO]     Analisi: 250/500 — candidati: 1
+2026-03-25 17:06:37,651 [INFO]     Analisi: 300/500 — candidati: 1
+2026-03-25 17:06:37,806 [INFO]     Analisi: 350/500 — candidati: 1
+2026-03-25 17:06:38,851 [INFO]     Analisi: 400/500 — candidati: 1
+2026-03-25 17:06:39,772 [INFO]     Analisi: 450/500 — candidati: 1
+2026-03-25 17:06:40,570 [INFO]     Analisi: 500/500 — candidati: 1
+2026-03-25 17:06:46,841 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:06:52,304 [INFO] [agent2] 📉 Short top20 salvato: 3 candidati — data/predictive_short20.json
+2026-03-25 17:06:52,314 [INFO] [orchestrator] Ingested 1/1 predictions.
+2026-03-25 17:06:52,314 [INFO] [agent2] Top20 ingested in learning DB (regime=bear)
+2026-03-25 17:06:52,315 [INFO] ✅ Candidati bullish: 1 | Top20 avg score: 61.6 | #1: SATL (61.6)
+2026-03-25 17:06:52,320 [INFO] 💾 Salvati: data/predictive_top100.json | data/top10_bullish.json | data/predictive_learning.json
+2026-03-25 17:06:52,330 [INFO] Predictive: 1 candidati, top pick: SATL
+2026-03-25 17:06:52,330 [INFO] ✅  3/8 Predictive Agent — OK
+2026-03-25 17:06:53,331 [INFO] 
+==================================================
+▶  4/8 Murphy Agent
+==================================================
+2026-03-25 17:06:53,341 [INFO] 📐 MURPHY AGENT — Analisi tecnica Murphy avviata
+2026-03-25 17:06:53,345 [INFO] [universe] 📋 Universo giornaliero: 1924 ticker (da cache)
+2026-03-25 17:06:53,345 [INFO] [murphy_agent] Universo: 500 ticker (da cache)
+2026-03-25 17:06:53,346 [INFO] [murphy_agent] Download OHLCV in corso...
+2026-03-25 17:06:56,903 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:07:06,944 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:07:11,402 [ERROR] 
+1 Failed download:
+2026-03-25 17:07:11,403 [ERROR] ['VTRS']: TypeError("'NoneType' object is not subscriptable")
+2026-03-25 17:07:12,595 [INFO] [murphy_agent] Downloaded 200/500 — loaded: 249
+2026-03-25 17:07:16,975 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:07:17,658 [INFO] [murphy_agent] Downloaded 400/500 — loaded: 449
+2026-03-25 17:07:19,564 [INFO] [murphy_agent] Download complete: 499/500 tickers loaded
+2026-03-25 17:07:19,565 [INFO] [murphy_agent] Dati pronti per 499 ticker
+2026-03-25 17:07:19,565 [INFO] [murphy_agent] Calcolo Murphy score in corso...
+2026-03-25 17:07:23,381 [INFO] [murphy] Ranked 499 tickers — 41 above min_score=40 — returning top 20.
+2026-03-25 17:07:23,382 [INFO] [murphy_agent] Top20 Murphy: 20 ticker trovati
+2026-03-25 17:07:23,456 [INFO] [orchestrator] Ingested 20/20 predictions.
+2026-03-25 17:07:23,457 [INFO] [murphy_agent] 20 predizioni Murphy loggate nel DB
+2026-03-25 17:07:23,463 [INFO] ✅ Murphy Agent completato — 20 titoli | Saved: data/murphy_top20.json
+2026-03-25 17:07:23,467 [INFO] Murphy: 20 picks
+2026-03-25 17:07:23,467 [INFO] ✅  4/8 Murphy Agent — OK
+2026-03-25 17:07:24,475 [INFO] 
+==================================================
+▶  5/8 Elite Agent (50 ticker)
+==================================================
+2026-03-25 17:07:24,486 [INFO] [elite_agent] ▶ Pre-market run avviato.
+2026-03-25 17:07:24,701 [INFO] [universe] 📋 Universo giornaliero: 1924 ticker (da cache)
+2026-03-25 17:07:24,701 [INFO] [elite_agent] Analisi su 50 ticker.
+2026-03-25 17:07:25,492 [INFO] [weight_opt] cma non disponibile — installa con: pip install cma
+2026-03-25 17:07:26,152 [INFO] [elite_agent] MTF analysis su top 17 ticker...
+2026-03-25 17:07:26,672 [INFO] [elite_agent] Scoring completato — 17 validi, top pick: WULF (elite_score: 50.1)
+2026-03-25 17:07:26,684 [INFO] [elite_agent] ✅ Pre-market completato — 17 picks calcolati.
+2026-03-25 17:07:26,685 [INFO] Elite: 17 picks, top: WULF
+2026-03-25 17:07:26,685 [INFO] ✅  5/8 Elite Agent (50 ticker) — OK
+2026-03-25 17:07:27,000 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:07:27,698 [INFO] 
+==================================================
+▶  6/8 Daily Digest
+==================================================
+2026-03-25 17:07:27,702 [WARNING] [digest] load predictive failed: 'charmap' codec can't decode byte 0x8f in position 4177: character maps to <undefined>
+2026-03-25 17:07:27,821 [INFO] [regime] Regime aggiornato: crash VIX=13.2 multiplier=0.28
+2026-03-25 17:07:28,675 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendMessage "HTTP/1.1 200 OK"
+2026-03-25 17:07:28,678 [INFO] [digest] ✅ Digest inviato con 47 bottoni inline.
+2026-03-25 17:07:28,688 [INFO] [pattern_tracker] Scan 26/47 ticker su 1d...
+2026-03-25 17:07:28,888 [INFO] [pattern_tracker] AMD: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:29,119 [WARNING] [pattern_tracker] SNAP ERRORE: only length-1 arrays can be converted to Python scalars
+2026-03-25 17:07:29,383 [INFO] [pattern_tracker] ITUB: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:29,537 [INFO] [pattern_tracker] RITM: ['bearish', 'neutral', 'bearish', 'bearish']
+2026-03-25 17:07:29,747 [INFO] [pattern_tracker] BBD: ['bearish', 'bullish', 'bullish', 'bearish']
+2026-03-25 17:07:30,050 [INFO] [pattern_tracker] MSFT: ['bearish', 'bearish', 'bearish', 'neutral']
+2026-03-25 17:07:30,233 [INFO] [pattern_tracker] CVE: ['bullish', 'bullish', 'bullish', 'neutral']
+2026-03-25 17:07:30,487 [INFO] [pattern_tracker] PFE: ['neutral', 'bearish', 'bullish', 'bullish']
+2026-03-25 17:07:30,763 [INFO] [pattern_tracker] BKR: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:30,969 [INFO] [pattern_tracker] INTC: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:33,546 [INFO] [pattern_tracker] OXY: ['bearish', 'bullish', 'neutral', 'bearish']
+2026-03-25 17:07:33,744 [INFO] [pattern_tracker] COP: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:34,013 [INFO] [pattern_tracker] NEE: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:34,266 [INFO] [pattern_tracker] OKE: ['bullish', 'bullish', 'bullish', 'neutral']
+2026-03-25 17:07:34,433 [INFO] [pattern_tracker] ON: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:34,647 [INFO] [pattern_tracker] WTI: ['bullish', 'bullish', 'bullish', 'neutral']
+2026-03-25 17:07:34,814 [INFO] [pattern_tracker] PL: ['bullish', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:34,995 [INFO] [pattern_tracker] CHWY: ['bullish', 'neutral', 'bullish', 'bullish']
+2026-03-25 17:07:35,137 [INFO] [pattern_tracker] VNRX: ['neutral', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:37,035 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:07:37,310 [INFO] [pattern_tracker] PDD: ['neutral', 'neutral', 'bullish', 'bullish']
+2026-03-25 17:07:37,517 [INFO] [pattern_tracker] AIR: ['bearish', 'neutral', 'bullish', 'bearish']
+2026-03-25 17:07:37,711 [INFO] [pattern_tracker] ORBS: ['neutral', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:37,933 [INFO] [pattern_tracker] TJX: ['neutral', 'neutral', 'bullish', 'bullish']
+2026-03-25 17:07:38,134 [INFO] [pattern_tracker] IMRX: ['neutral', 'bullish', 'bullish', 'bullish']
+2026-03-25 17:07:38,392 [INFO] [pattern_tracker] PEB: ['bullish', 'neutral', 'bullish', 'bullish']
+2026-03-25 17:07:38,425 [INFO] [pattern_tracker] Completato: 68 ticker → data/pattern_history\2026-03-25.json
+2026-03-25 17:07:47,063 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:07:52,275 [INFO] [pattern_tracker] Outcomes aggiornati in 0 file.
+2026-03-25 17:07:52,288 [INFO] [pattern_tracker] accuracy.json aggiornato.
+2026-03-25 17:07:52,290 [INFO] [digest] Pattern scan giornaliero completato.
+2026-03-25 17:07:52,296 [INFO] [track_record] Logged 47 picks for 2026-03-25.
+2026-03-25 17:07:52,296 [INFO] Track record: 47 pick loggati, regime=bear
+2026-03-25 17:07:52,296 [INFO] ✅  6/8 Daily Digest — OK
+2026-03-25 17:07:54,305 [INFO] 
+==================================================
+▶  7/8 Supervisor Health Check
+==================================================
+2026-03-25 17:07:55,040 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getMe "HTTP/1.1 200 OK"
+2026-03-25 17:07:55,119 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendMessage "HTTP/1.1 200 OK"
+2026-03-25 17:07:55,122 [INFO] Supervisor: 4 OK, 0 stale: []
+2026-03-25 17:07:55,123 [INFO] ✅  7/8 Supervisor Health Check — OK
+2026-03-25 17:07:56,130 [INFO] 
+==================================================
+▶  8/8 Learning Cycle
+==================================================
+2026-03-25 17:07:56,130 [INFO] [LEARNING] Nightly cycle started.
+2026-03-25 17:07:56,306 [INFO] [regime] Current regime: bear (VIX=25.96, SPX20d=-5.0%)
+2026-03-25 17:07:56,306 [INFO] [learning] Regime: bear
+2026-03-25 17:07:57,091 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:08:04,545 [INFO] [feedback] Verification complete: 21 processed, 21 outcomes written, 42 skipped
+2026-03-25 17:08:04,546 [INFO] [learning] Verified: 21, outcomes: 21
+2026-03-25 17:08:04,570 [INFO] [feedback] Technical postmortem: 21 records written.
+2026-03-25 17:08:04,571 [INFO] [learning] Postmortems: 21
+2026-03-25 17:08:04,595 [INFO] [sector_calibrator] Updated 21 sector outcomes.
+2026-03-25 17:08:04,623 [INFO] [confidence] Calibration updated.
+2026-03-25 17:08:04,641 [INFO] [rl_agent] Q-table updated from 21 outcomes.
+2026-03-25 17:08:04,645 [INFO] [meta_learner] Only 0 samples — need 50 to train.
+2026-03-25 17:08:04,647 [INFO] [drift] Insufficient data: recent=27, ref=0
+2026-03-25 17:08:04,647 [INFO] [learning] ml_features labeled: 0
+2026-03-25 17:08:04,648 [INFO] [meta_learner] Only 0 samples — need 50 to train.
+2026-03-25 17:08:04,648 [INFO] [ml_classifier] Logistic fallback training: {'trained': False, 'n_samples': 0}
+2026-03-25 17:08:04,648 [INFO] [learning] LightGBM training: {'trained': False, 'n_samples': 0}
+2026-03-25 17:08:04,650 [INFO] [learning] Walk-forward: has_edge=None mean_auc=None
+2026-03-25 17:08:04,650 [INFO] [LEARNING] Nightly cycle complete — verified=21 outcomes=21 drift=False meta_trained=False lgb_trained=False
+2026-03-25 17:08:07,122 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:08:17,148 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getUpdates "HTTP/1.1 200 OK"
+2026-03-25 17:08:19,292 [INFO] [pattern_tracker] Outcomes aggiornati in 0 file.
+2026-03-25 17:08:19,307 [INFO] [pattern_tracker] accuracy.json aggiornato.
+2026-03-25 17:08:19,329 [INFO] [pattern_optimizer] Appreso: 23 pattern, 152 record storici, 3 file.
+2026-03-25 17:08:19,329 [INFO] [LEARNING] Pattern optimizer: 0 file aggiornati, 23 pesi appresi.
+2026-03-25 17:08:19,963 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getMe "HTTP/1.1 200 OK"
+2026-03-25 17:08:20,049 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendMessage "HTTP/1.1 200 OK"
+2026-03-25 17:08:20,050 [INFO] ✅  8/8 Learning Cycle — OK
+2026-03-25 17:08:20,952 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/getMe "HTTP/1.1 200 OK"
+2026-03-25 17:08:21,047 [INFO] HTTP Request: POST https://api.telegram.org/bot8531940922:AAEPQ5ngsDZhKm7yGibpgAlDK8q717H6G6I/sendMessage "HTTP/1.1 200 OK"
+2026-03-25 17:08:21,048 [INFO] 
+==================================================
+2026-03-25 17:08:21,049 [INFO] TEST COMPLETATO in 3m 32s
+2026-03-25 17:08:21,049 [INFO] ==================================================

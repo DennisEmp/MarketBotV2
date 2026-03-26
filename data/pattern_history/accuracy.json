@@ -1,0 +1,85 @@
+{
+  "updated_at": "2026-03-25T17:08:19.306335",
+  "stats": {
+    "generale": {
+      "1": {
+        "win": 35,
+        "loss": 41,
+        "total": 76,
+        "win_rate": 46.1
+      },
+      "3": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      },
+      "5": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      }
+    },
+    "murphy": {
+      "1": {
+        "win": 32,
+        "loss": 42,
+        "total": 74,
+        "win_rate": 43.2
+      },
+      "3": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      },
+      "5": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      }
+    },
+    "elite": {
+      "1": {
+        "win": 42,
+        "loss": 37,
+        "total": 79,
+        "win_rate": 53.2
+      },
+      "3": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      },
+      "5": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      }
+    },
+    "ai": {
+      "1": {
+        "win": 31,
+        "loss": 33,
+        "total": 64,
+        "win_rate": 48.4
+      },
+      "3": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      },
+      "5": {
+        "win": 0,
+        "loss": 0,
+        "total": 0,
+        "win_rate": null
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "picks": [
+    {
+      "score": 86,
+      "reasons": [
+        "\ud83d\udcca RSI 52.7 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD crossover rialzista \u2014 segnale di acquisto",
+        "\ud83d\udcca Volume 1.63x media \u2014 aumento interesse",
+        "\ud83d\udcc8 Prezzo sopra SMA20 \u2014 momentum positivo a breve",
+        "\ud83d\ude80 Momentum forte: +11.81%",
+        "\ud83c\udfaf Prezzo nella banda centrale BB \u2014 zona ideale"
+      ],
+      "pct": 11.81,
+      "price": 0.0,
+      "rsi": 52.7,
+      "vol_ratio": 1.63,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=CHWY",
+      "ticker": "CHWY"
+    },
+    {
+      "score": 84,
+      "reasons": [
+        "\ud83d\udcca RSI 51.0 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD sopra signal line \u2014 trend positivo",
+        "\ud83d\udd25 Volume spike 5.93x media \u2014 forte interesse istituzionale",
+        "\ud83d\udcc8 Prezzo sopra SMA20 \u2014 momentum positivo a breve",
+        "\ud83d\ude80 Momentum forte: +4.65%",
+        "\ud83c\udfaf Prezzo nella banda centrale BB \u2014 zona ideale"
+      ],
+      "pct": 4.65,
+      "price": 0.0,
+      "rsi": 51.0,
+      "vol_ratio": 5.93,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=VNRX",
+      "ticker": "VNRX"
+    },
+    {
+      "score": 82,
+      "reasons": [
+        "\ud83d\udcca RSI 55.5 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD crossover rialzista \u2014 segnale di acquisto",
+        "\ud83d\udd25 Volume spike 2.05x media \u2014 forte interesse istituzionale",
+        "\ud83d\udcc8 Prezzo sopra SMA20 \u2014 momentum positivo a breve",
+        "\ud83d\ude80 Momentum forte: +6.83%"
+      ],
+      "pct": 6.83,
+      "price": 0.0,
+      "rsi": 55.5,
+      "vol_ratio": 2.05,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=PDD",
+      "ticker": "PDD"
+    },
+    {
+      "score": 78,
+      "reasons": [
+        "\ud83d\udcca RSI 64.4 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD crossover rialzista \u2014 segnale di acquisto",
+        "\ud83d\udcca Volume nella norma (1.31x media)",
+        "\ud83d\udcc8 Prezzo > SMA20 > SMA50 \u2014 trend rialzista confermato",
+        "\ud83d\ude80 Momentum forte: +12.88%",
+        "\u26a0\ufe0f Vicino banda superiore BB \u2014 possibile resistenza"
+      ],
+      "pct": 12.88,
+      "price": 0.0,
+      "rsi": 64.4,
+      "vol_ratio": 1.31,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=AIR",
+      "ticker": "AIR"
+    },
+    {
+      "score": 76,
+      "reasons": [
+        "\ud83d\udcca RSI 57.2 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD sopra signal line \u2014 trend positivo",
+        "\ud83d\udd25 Volume spike 2.19x media \u2014 forte interesse istituzionale",
+        "\ud83d\udcc8 Prezzo sopra SMA20 \u2014 momentum positivo a breve",
+        "\ud83d\ude80 Momentum forte: +5.83%",
+        "\u26a0\ufe0f Vicino banda superiore BB \u2014 possibile resistenza"
+      ],
+      "pct": 5.83,
+      "price": 0.0,
+      "rsi": 57.2,
+      "vol_ratio": 2.19,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=ORBS",
+      "ticker": "ORBS"
+    },
+    {
+      "score": 76,
+      "reasons": [
+        "\ud83d\udcca RSI 56.5 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD crossover rialzista \u2014 segnale di acquisto",
+        "\ud83d\udcc9 Volume basso (0.26x media) \u2014 poca liquidit\u00e0",
+        "\ud83d\udcc8 Prezzo > SMA20 > SMA50 \u2014 trend rialzista confermato",
+        "\u2705 Momentum positivo: +0.51%",
+        "\ud83c\udfaf Prezzo nella banda centrale BB \u2014 zona ideale"
+      ],
+      "pct": 0.51,
+      "price": 0.0,
+      "rsi": 56.5,
+      "vol_ratio": 0.26,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=TJX",
+      "ticker": "TJX"
+    },
+    {
+      "score": 76,
+      "reasons": [
+        "\ud83d\udcca RSI 55.5 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD crossover rialzista \u2014 segnale di acquisto",
+        "\ud83d\udcc9 Volume basso (0.23x media) \u2014 poca liquidit\u00e0",
+        "\ud83d\udcc8 Prezzo > SMA20 > SMA50 \u2014 trend rialzista confermato",
+        "\u2705 Momentum positivo: +1.91%",
+        "\ud83c\udfaf Prezzo nella banda centrale BB \u2014 zona ideale"
+      ],
+      "pct": 1.91,
+      "price": 0.0,
+      "rsi": 55.5,
+      "vol_ratio": 0.23,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=IMRX",
+      "ticker": "IMRX"
+    },
+    {
+      "score": 76,
+      "reasons": [
+        "\ud83d\udcca RSI 55.7 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD crossover rialzista \u2014 segnale di acquisto",
+        "\ud83d\udcc9 Volume basso (0.1x media) \u2014 poca liquidit\u00e0",
+        "\ud83d\udcc8 Prezzo > SMA20 > SMA50 \u2014 trend rialzista confermato",
+        "\u2705 Momentum positivo: +1.6%",
+        "\ud83c\udfaf Prezzo nella banda centrale BB \u2014 zona ideale"
+      ],
+      "pct": 1.6,
+      "price": 0.0,
+      "rsi": 55.7,
+      "vol_ratio": 0.1,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=PEB",
+      "ticker": "PEB"
+    },
+    {
+      "score": 76,
+      "reasons": [
+        "\ud83d\udcca RSI 58.1 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD sopra signal line \u2014 trend positivo",
+        "\ud83d\udd25 Volume spike 14.04x media \u2014 forte interesse istituzionale",
+        "\ud83d\udcc8 Prezzo sopra SMA20 \u2014 momentum positivo a breve",
+        "\ud83d\ude80 Momentum forte: +18.02%",
+        "\u26a0\ufe0f Vicino banda superiore BB \u2014 possibile resistenza"
+      ],
+      "pct": 18.02,
+      "price": 0.0,
+      "rsi": 58.1,
+      "vol_ratio": 14.04,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=BZAI",
+      "ticker": "BZAI"
+    },
+    {
+      "score": 76,
+      "reasons": [
+        "\ud83d\udcca RSI 61.4 \u2014 momentum sano (zona 40-65)",
+        "\ud83d\udcc8 MACD sopra signal line \u2014 trend positivo",
+        "\ud83d\udd25 Volume spike 13.95x media \u2014 forte interesse istituzionale",
+        "\ud83d\udcc8 Prezzo sopra SMA20 \u2014 momentum positivo a breve",
+        "\ud83d\ude80 Momentum forte: +13.42%",
+        "\u26a0\ufe0f Vicino banda superiore BB \u2014 possibile resistenza"
+      ],
+      "pct": 13.42,
+      "price": 0.0,
+      "rsi": 61.4,
+      "vol_ratio": 13.95,
+      "tv_url": "https://www.tradingview.com/chart/?symbol=DXYZ",
+      "ticker": "DXYZ"
+    }
+  ],
+  "ts": "2026-03-25T17:06:12.257408"
+}
