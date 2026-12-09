@@ -1,0 +1,30 @@
+# ── Core ───────────────────────────────────────────
+python-telegram-bot>=20
+APScheduler>=3.10,<4
+python-dotenv
+pytz
+requests
+
+# ── Dati e indicatori ──────────────────────────────
+yfinance
+pandas
+numpy
+pandas-ta
+lxml
+
+# ── Grafica ────────────────────────────────────────
+matplotlib
+mplfinance
+squarify
+plotly
+
+# ── AI / News ──────────────────────────────────────
+openai
+feedparser
+
+# ── Opzionali (il bot funziona anche senza) ────────
+lightgbm
+scikit-learn
+cma
+praw
+tweepy

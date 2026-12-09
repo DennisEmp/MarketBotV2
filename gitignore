@@ -1,0 +1,29 @@
+# ── Segreti ────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# ── Runtime: database, log, cache ──────────────────
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.log
+data/liquid_cache.json
+data/blacklist.json
+
+# Output giornalieri degli agenti (si rigenerano ogni mattina)
+data/*.json
+data/pattern_history/
+
+# ── Editor / tool locali ───────────────────────────
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
